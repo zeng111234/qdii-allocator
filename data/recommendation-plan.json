@@ -1,28 +1,27 @@
 {
   "schemaVersion": "PersonalizedRecommendationPlanV2",
   "strategyVersion": "personalized-target-allocation-v2.1",
-  "allocationWeek": "2026-11-23",
+  "allocationWeek": "2026-11-30",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-30",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "RISK_ANCHOR_DRAWDOWN_15",
-    "NON_TRADING_DAY"
+    "RISK_ANCHOR_DRAWDOWN_15"
   ],
   "dataFreshness": {
     "status": "FRESH",
     "latestNavDate": "2026-11-27",
-    "maxTradingDayLag": 1,
+    "maxTradingDayLag": 2,
     "observationCount": 26
   },
   "budget": 0,
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1464.68,
-    "valuedSubtotal": 1464.68,
-    "totalWithCash": 1464.68,
+    "currentValue": 1471.38,
+    "valuedSubtotal": 1471.38,
+    "totalWithCash": 1471.38,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -68,18 +67,18 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.1022,
-    "GROWTH_TECH": 0.6363,
-    "NON_US": 0.2097,
-    "DEFENSIVE": 0.0518,
+    "US_BROAD": 0.1018,
+    "GROWTH_TECH": 0.6373,
+    "NON_US": 0.2093,
+    "DEFENSIVE": 0.0516,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.3978,
-    "GROWTH_TECH": -0.2863,
-    "NON_US": -0.1597,
-    "DEFENSIVE": 0.0482,
+    "US_BROAD": 0.3982,
+    "GROWTH_TECH": -0.2873,
+    "NON_US": -0.1593,
+    "DEFENSIVE": 0.0484,
     "CASH": 0
   },
   "executionRoutes": [],
@@ -138,7 +137,7 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1671,
+  "riskAnchorDrawdown": -0.1633,
   "marketRanking": [
     {
       "code": "000369",
@@ -226,7 +225,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "001092",
@@ -242,7 +241,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "015204",
@@ -250,7 +249,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-25"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "015558",
@@ -300,7 +299,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "096001",
@@ -332,7 +331,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "163208",
@@ -380,7 +379,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "006373",
@@ -404,7 +403,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "008253",
@@ -412,7 +411,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "501226",
@@ -420,7 +419,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-11-26"
+      "latestNavDate": "2026-11-27"
     },
     {
       "code": "000041",
@@ -431,7 +430,7 @@
       "latestNavDate": "2026-11-26"
     }
   ],
-  "date": "2026-11-28",
+  "date": "2026-11-30",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -471,8 +470,8 @@
     "marketTemperature": 50,
     "overheatReduced": false
   },
-  "decisionMode": "DATA_BLOCKED",
-  "blockedStage": "NON_TRADING_DAY",
+  "decisionMode": "RISK_STOP",
+  "blockedStage": "RISK_DRAWDOWN_STOP",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
