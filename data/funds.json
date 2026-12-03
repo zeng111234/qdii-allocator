@@ -415,7 +415,7 @@
       "name": "国富全球科技互联混合(QDII)A",
       "type": "全球科技",
       "feeRate": 1.2,
-      "dailyLimit": 10000,
+      "dailyLimit": 100,
       "status": "active",
       "settleDays": 2,
       "minPurchase": 10,
@@ -510,5 +510,5 @@
   ],
   "_lastUpdated": "2026-12-03",
   "_updateNote": "Added indexGroup for dedup + contrarian scoring",
-  "_purchaseAvailabilityUpdatedAt": "2026-12-02T22:31:30.284Z"
+  "_purchaseAvailabilityUpdatedAt": "2026-12-03T10:56:55.133Z"
 }
