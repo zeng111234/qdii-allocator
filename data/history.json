@@ -5570,7 +5570,7 @@
             "TREND_DETERIORATING"
           ],
           "followUp5dReturn": -0.43,
-          "followUp10dReturn": null
+          "followUp10dReturn": 0.83
         },
         {
           "rank": 2,
@@ -5583,7 +5583,7 @@
             "TREND_DETERIORATING"
           ],
           "followUp5dReturn": 2.02,
-          "followUp10dReturn": null
+          "followUp10dReturn": 0.49
         }
       ]
     },
@@ -5684,7 +5684,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -1.44,
-          "followUp10dReturn": null
+          "followUp10dReturn": 0.72
         },
         {
           "rank": 2,
@@ -5697,7 +5697,7 @@
             "PORTFOLIO_FULL"
           ],
           "followUp5dReturn": -1.14,
-          "followUp10dReturn": null
+          "followUp10dReturn": -0.08
         }
       ]
     },
@@ -6021,7 +6021,7 @@
           "suitabilityScore": 75,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 2.2,
           "followUp10dReturn": null
         },
         {
@@ -6032,7 +6032,7 @@
           "suitabilityScore": 68.44,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": -2.22,
           "followUp10dReturn": null
         }
       ]
@@ -6132,7 +6132,7 @@
           "suitabilityScore": 73.44,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": -2.19,
           "followUp10dReturn": null
         },
         {
@@ -6143,7 +6143,7 @@
           "suitabilityScore": 72.81,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 0.72,
           "followUp10dReturn": null
         }
       ]
@@ -6243,7 +6243,7 @@
           "suitabilityScore": 72.5,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 1.23,
           "followUp10dReturn": null
         },
         {
@@ -6254,7 +6254,7 @@
           "suitabilityScore": 72.19,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": -2.21,
           "followUp10dReturn": null
         }
       ]
@@ -6613,7 +6613,7 @@
       "dataFreshness": {
         "status": "FRESH",
         "latestNavDate": "2026-12-07",
-        "maxTradingDayLag": 2,
+        "maxTradingDayLag": 1,
         "observationCount": 25
       },
       "signalHealth": {
@@ -6625,8 +6625,8 @@
         },
         "shadow": {
           "count": 20,
-          "winRate": 50,
-          "averageReturn": 0.51
+          "winRate": 60,
+          "averageReturn": 0.75
         },
         "evidenceSource": "SHADOW",
         "breakerTriggered": false,
@@ -6690,8 +6690,8 @@
           "rank": 1,
           "code": "000369",
           "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 74.72,
-          "suitabilityScore": 74.72,
+          "score": 76.67,
+          "suitabilityScore": 76.67,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
@@ -6701,8 +6701,8 @@
           "rank": 2,
           "code": "007280",
           "name": "摩根日本精选股票(QDII)A",
-          "score": 66.95,
-          "suitabilityScore": 66.95,
+          "score": 70.56,
+          "suitabilityScore": 70.56,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
