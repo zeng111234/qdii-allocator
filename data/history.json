@@ -6260,7 +6260,7 @@
             "FUND_WEIGHT_LIMIT",
             "INDEX_GROUP_LIMIT"
           ],
-          "followUp5dReturn": null,
+          "followUp5dReturn": -0.47,
           "followUp10dReturn": null
         }
       ]
@@ -6611,7 +6611,7 @@
       ],
       "dataFreshness": {
         "status": "FRESH",
-        "latestNavDate": "2026-12-08",
+        "latestNavDate": "2026-12-09",
         "maxTradingDayLag": 2,
         "observationCount": 25
       },
@@ -6624,8 +6624,8 @@
         },
         "shadow": {
           "count": 20,
-          "winRate": 60,
-          "averageReturn": 0.75
+          "winRate": 55,
+          "averageReturn": 0.56
         },
         "evidenceSource": "SHADOW",
         "breakerTriggered": false,
@@ -6700,8 +6700,8 @@
           "rank": 2,
           "code": "007280",
           "name": "摩根日本精选股票(QDII)A",
-          "score": 71.11,
-          "suitabilityScore": 71.11,
+          "score": 66.67,
+          "suitabilityScore": 66.67,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
