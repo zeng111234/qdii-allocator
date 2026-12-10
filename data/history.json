@@ -5686,7 +5686,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": 1.31,
-          "followUp10dReturn": null
+          "followUp10dReturn": 0.58
         },
         {
           "rank": 2,
@@ -5697,7 +5697,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -0.62,
-          "followUp10dReturn": null
+          "followUp10dReturn": -1.04
         }
       ]
     },
@@ -6610,8 +6610,8 @@
       ],
       "dataFreshness": {
         "status": "FRESH",
-        "latestNavDate": "2026-12-09",
-        "maxTradingDayLag": 2,
+        "latestNavDate": "2026-12-10",
+        "maxTradingDayLag": 1,
         "observationCount": 25
       },
       "signalHealth": {
@@ -6688,8 +6688,8 @@
           "rank": 1,
           "code": "000369",
           "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 78.61,
-          "suitabilityScore": 78.61,
+          "score": 77.5,
+          "suitabilityScore": 77.5,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
@@ -6697,10 +6697,10 @@
         },
         {
           "rank": 2,
-          "code": "007280",
-          "name": "摩根日本精选股票(QDII)A",
-          "score": 64.72,
-          "suitabilityScore": 64.72,
+          "code": "000614",
+          "name": "华安德国DAX30A(QDII)",
+          "score": 60.56,
+          "suitabilityScore": 60.56,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
