@@ -4,27 +4,25 @@
   "allocationWeek": "2026-12-07",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "ACCEPTANCE_GATE",
-    "ALPHA_GATE_NOT_PASSED",
-    "AGGRESSIVE_BETA_NOT_ALPHA",
+    "RISK_ANCHOR_DRAWDOWN_15",
     "NAV_REFRESH_FAILED"
   ],
   "dataFreshness": {
     "status": "FRESH",
-    "latestNavDate": "2026-12-10",
-    "maxTradingDayLag": 2,
+    "latestNavDate": "2026-12-11",
+    "maxTradingDayLag": 1,
     "observationCount": 25
   },
   "budget": 0,
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1511.33,
-    "valuedSubtotal": 1511.33,
-    "totalWithCash": 1511.33,
+    "currentValue": 1477.01,
+    "valuedSubtotal": 1477.01,
+    "totalWithCash": 1477.01,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -70,18 +68,18 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.1001,
-    "GROWTH_TECH": 0.6379,
-    "NON_US": 0.2117,
-    "DEFENSIVE": 0.0503,
+    "US_BROAD": 0.0998,
+    "GROWTH_TECH": 0.636,
+    "NON_US": 0.2132,
+    "DEFENSIVE": 0.0511,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.3999,
-    "GROWTH_TECH": -0.2879,
-    "NON_US": -0.1617,
-    "DEFENSIVE": 0.0497,
+    "US_BROAD": 0.4002,
+    "GROWTH_TECH": -0.286,
+    "NON_US": -0.1632,
+    "DEFENSIVE": 0.0489,
     "CASH": 0
   },
   "executionRoutes": [],
@@ -113,7 +111,7 @@
       "holdingDays": 126,
       "medianExcess12Week": -5.1,
       "drawdownGapPercentagePoints": -32.93,
-      "shadowWeeks": 12,
+      "shadowWeeks": 11,
       "hardRiskViolations": 0,
       "feesIncluded": true,
       "qdiiLagIncluded": true,
@@ -140,25 +138,14 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1406,
+  "riskAnchorDrawdown": -0.1601,
   "marketRanking": [
     {
       "code": "000369",
       "name": "广发全球医疗保健指数人民币(QDII)A",
       "indexGroup": "GLOBAL_MEDICAL",
-      "marketScore": 77.5,
+      "marketScore": 72.78,
       "blockedBy": [],
-      "channelCount": 1,
-      "routingAlternatives": []
-    },
-    {
-      "code": "007280",
-      "name": "摩根日本精选股票(QDII)A",
-      "indexGroup": "JAPAN",
-      "marketScore": 65.56,
-      "blockedBy": [
-        "TREND_DETERIORATING"
-      ],
       "channelCount": 1,
       "routingAlternatives": []
     },
@@ -166,7 +153,7 @@
       "code": "017641",
       "name": "摩根标普500指数(QDII)A",
       "indexGroup": "SPX500",
-      "marketScore": 64.45,
+      "marketScore": 65,
       "blockedBy": [
         "TREND_DETERIORATING"
       ],
@@ -177,8 +164,10 @@
       "code": "000614",
       "name": "华安德国DAX30A(QDII)",
       "indexGroup": "EUROPE",
-      "marketScore": 60.56,
-      "blockedBy": [],
+      "marketScore": 62.78,
+      "blockedBy": [
+        "TREND_DETERIORATING"
+      ],
       "channelCount": 1,
       "routingAlternatives": []
     },
@@ -186,9 +175,20 @@
       "code": "000179",
       "name": "广发美国房地产A(QDII)",
       "indexGroup": "US_REIT",
-      "marketScore": 58.61,
+      "marketScore": 60,
       "blockedBy": [
         "PORTFOLIO_FULL"
+      ],
+      "channelCount": 1,
+      "routingAlternatives": []
+    },
+    {
+      "code": "007280",
+      "name": "摩根日本精选股票(QDII)A",
+      "indexGroup": "JAPAN",
+      "marketScore": 54.45,
+      "blockedBy": [
+        "TREND_DETERIORATING"
       ],
       "channelCount": 1,
       "routingAlternatives": []
@@ -197,7 +197,7 @@
       "code": "539001",
       "name": "建信纳斯达克100A(QDII)",
       "indexGroup": "NDX100",
-      "marketScore": 39.16,
+      "marketScore": 41.39,
       "blockedBy": [
         "TREND_DETERIORATING",
         "PORTFOLIO_FULL",
@@ -205,8 +205,8 @@
       ],
       "channelCount": 4,
       "routingAlternatives": [
-        "270042",
         "019524",
+        "270042",
         "000834"
       ]
     },
@@ -214,7 +214,7 @@
       "code": "320013",
       "name": "诺安全球黄金(QDII-FOF)A",
       "indexGroup": "GOLD",
-      "marketScore": 29.44,
+      "marketScore": 32.22,
       "blockedBy": [
         "DRAWDOWN_OVER_20",
         "PORTFOLIO_FULL"
@@ -231,7 +231,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "001092",
@@ -239,7 +239,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "012920",
@@ -247,7 +247,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "015204",
@@ -255,7 +255,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "015558",
@@ -264,7 +264,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-10"
+      "latestNavDate": "2026-12-11"
     },
     {
       "code": "016664",
@@ -272,7 +272,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "019067",
@@ -281,7 +281,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-10"
+      "latestNavDate": "2026-12-11"
     },
     {
       "code": "040018",
@@ -289,7 +289,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "040046",
@@ -297,7 +297,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "050015",
@@ -305,7 +305,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "096001",
@@ -313,7 +313,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "160213",
@@ -321,7 +321,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "160216",
@@ -329,7 +329,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "161125",
@@ -337,7 +337,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "163208",
@@ -345,7 +345,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "270023",
@@ -353,7 +353,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "539002",
@@ -361,7 +361,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "008763",
@@ -369,7 +369,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "017730",
@@ -377,7 +377,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "006373",
@@ -385,7 +385,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "100055",
@@ -393,7 +393,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "005698",
@@ -401,7 +401,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "008253",
@@ -409,7 +409,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "501226",
@@ -417,7 +417,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     },
     {
       "code": "000041",
@@ -425,10 +425,10 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-09"
+      "latestNavDate": "2026-12-10"
     }
   ],
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -466,29 +466,19 @@
     "dailySpent": 0,
     "weeklyManualBuysIncluded": true,
     "marketTemperature": 50,
-    "overheatReduced": false,
-    "dailyLimit": 20,
-    "dailyRemaining": 20,
-    "weeklyLimit": 100,
-    "weeklyRemaining": 100,
-    "requestedBudget": 20,
-    "signalConfirmed": false
+    "overheatReduced": false
   },
   "decisionMode": "DATA_BLOCKED",
-  "recommendationBasis": "AGGRESSIVE_TARGET_ALLOCATION",
-  "expectedEdge": "HIGHER_EXPECTED_BETA_NOT_PROVEN_ALPHA",
   "blockedStage": "NAV_REFRESH_FAILED",
   "routeDiagnostics": {
-    "requestedBudget": 20,
-    "allocatedBudget": 20,
-    "eligibleBuckets": [
-      "US_BROAD",
-      "DEFENSIVE"
-    ],
-    "eligibleHeldChannelCount": 1,
+    "requestedBudget": 0,
+    "allocatedBudget": 0,
+    "eligibleBuckets": [],
+    "eligibleHeldChannelCount": 0,
     "eligibleNewChannelCount": 0,
-    "blockReasons": [],
-    "remainingBudget": 0
+    "blockReasons": [
+      "RISK_ANCHOR_DRAWDOWN_15"
+    ]
   },
   "ranked": [],
   "personalized": true,
