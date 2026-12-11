@@ -4,18 +4,18 @@
   "allocationWeek": "2026-12-07",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "action": "HARD_PAUSE",
   "pauseReasons": [
     "ACCEPTANCE_GATE",
     "ALPHA_GATE_NOT_PASSED",
     "AGGRESSIVE_BETA_NOT_ALPHA",
-    "PURCHASE_AVAILABILITY_STALE"
+    "NAV_REFRESH_FAILED"
   ],
   "dataFreshness": {
     "status": "FRESH",
     "latestNavDate": "2026-12-10",
-    "maxTradingDayLag": 1,
+    "maxTradingDayLag": 2,
     "observationCount": 25
   },
   "budget": 0,
@@ -428,7 +428,7 @@
       "latestNavDate": "2026-12-09"
     }
   ],
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -477,7 +477,7 @@
   "decisionMode": "DATA_BLOCKED",
   "recommendationBasis": "AGGRESSIVE_TARGET_ALLOCATION",
   "expectedEdge": "HIGHER_EXPECTED_BETA_NOT_PROVEN_ALPHA",
-  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
+  "blockedStage": "NAV_REFRESH_FAILED",
   "routeDiagnostics": {
     "requestedBudget": 20,
     "allocatedBudget": 20,
@@ -485,7 +485,7 @@
       "US_BROAD",
       "DEFENSIVE"
     ],
-    "eligibleHeldChannelCount": 2,
+    "eligibleHeldChannelCount": 1,
     "eligibleNewChannelCount": 0,
     "blockReasons": [],
     "remainingBudget": 0
