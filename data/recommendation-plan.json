@@ -4,15 +4,16 @@
   "allocationWeek": "2026-12-14",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "RISK_ANCHOR_DRAWDOWN_15"
+    "RISK_ANCHOR_DRAWDOWN_15",
+    "PURCHASE_AVAILABILITY_STALE"
   ],
   "dataFreshness": {
     "status": "FRESH",
     "latestNavDate": "2026-12-14",
-    "maxTradingDayLag": 1,
+    "maxTradingDayLag": 2,
     "observationCount": 24
   },
   "budget": 0,
@@ -110,7 +111,7 @@
       "holdingDays": 126,
       "medianExcess12Week": -5.1,
       "drawdownGapPercentagePoints": -32.93,
-      "shadowWeeks": 11,
+      "shadowWeeks": 12,
       "hardRiskViolations": 0,
       "feesIncluded": true,
       "qdiiLagIncluded": true,
@@ -419,7 +420,7 @@
       "latestNavDate": "2026-12-11"
     }
   ],
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -459,8 +460,8 @@
     "marketTemperature": 50,
     "overheatReduced": false
   },
-  "decisionMode": "RISK_STOP",
-  "blockedStage": "RISK_DRAWDOWN_STOP",
+  "decisionMode": "DATA_BLOCKED",
+  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
