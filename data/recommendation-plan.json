@@ -4,11 +4,10 @@
   "allocationWeek": "2026-12-14",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-17",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "RISK_ANCHOR_DRAWDOWN_15",
-    "NAV_REFRESH_FAILED"
+    "RISK_ANCHOR_DRAWDOWN_15"
   ],
   "dataFreshness": {
     "status": "FRESH",
@@ -20,9 +19,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1463.86,
-    "valuedSubtotal": 1463.86,
-    "totalWithCash": 1463.86,
+    "currentValue": 1463.08,
+    "valuedSubtotal": 1463.08,
+    "totalWithCash": 1463.08,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -68,17 +67,17 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.0986,
-    "GROWTH_TECH": 0.6376,
-    "NON_US": 0.2127,
+    "US_BROAD": 0.0987,
+    "GROWTH_TECH": 0.6374,
+    "NON_US": 0.2128,
     "DEFENSIVE": 0.0512,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.4014,
-    "GROWTH_TECH": -0.2876,
-    "NON_US": -0.1627,
+    "US_BROAD": 0.4013,
+    "GROWTH_TECH": -0.2874,
+    "NON_US": -0.1628,
     "DEFENSIVE": 0.0488,
     "CASH": 0
   },
@@ -138,13 +137,13 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1676,
+  "riskAnchorDrawdown": -0.168,
   "marketRanking": [
     {
       "code": "000369",
       "name": "广发全球医疗保健指数人民币(QDII)A",
       "indexGroup": "GLOBAL_MEDICAL",
-      "marketScore": 76.5,
+      "marketScore": 77,
       "blockedBy": [],
       "channelCount": 1,
       "routingAlternatives": []
@@ -161,6 +160,17 @@
       "routingAlternatives": []
     },
     {
+      "code": "007280",
+      "name": "摩根日本精选股票(QDII)A",
+      "indexGroup": "JAPAN",
+      "marketScore": 61,
+      "blockedBy": [
+        "TREND_DETERIORATING"
+      ],
+      "channelCount": 1,
+      "routingAlternatives": []
+    },
+    {
       "code": "017641",
       "name": "摩根标普500指数(QDII)A",
       "indexGroup": "SPX500",
@@ -172,21 +182,10 @@
       "routingAlternatives": []
     },
     {
-      "code": "007280",
-      "name": "摩根日本精选股票(QDII)A",
-      "indexGroup": "JAPAN",
-      "marketScore": 60.75,
-      "blockedBy": [
-        "TREND_DETERIORATING"
-      ],
-      "channelCount": 1,
-      "routingAlternatives": []
-    },
-    {
       "code": "000614",
       "name": "华安德国DAX30A(QDII)",
       "indexGroup": "EUROPE",
-      "marketScore": 58,
+      "marketScore": 58.25,
       "blockedBy": [
         "TREND_DETERIORATING"
       ],
@@ -197,15 +196,15 @@
       "code": "019524",
       "name": "华泰柏瑞纳斯达克100指数(QDII)A",
       "indexGroup": "NDX100",
-      "marketScore": 48.25,
+      "marketScore": 45,
       "blockedBy": [
         "TREND_DETERIORATING",
         "INDEX_GROUP_LIMIT"
       ],
       "channelCount": 5,
       "routingAlternatives": [
-        "270042",
         "539001",
+        "270042",
         "000834",
         "160213"
       ]
@@ -421,7 +420,7 @@
       "latestNavDate": "2026-12-15"
     }
   ],
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -461,8 +460,8 @@
     "marketTemperature": 50,
     "overheatReduced": false
   },
-  "decisionMode": "DATA_BLOCKED",
-  "blockedStage": "NAV_REFRESH_FAILED",
+  "decisionMode": "RISK_STOP",
+  "blockedStage": "RISK_DRAWDOWN_STOP",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
