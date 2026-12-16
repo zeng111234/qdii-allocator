@@ -224,7 +224,7 @@
       "shareClass": "A",
       "feeRate": 0.8,
       "custodyFee": 0.2,
-      "dailyLimit": 0,
+      "dailyLimit": 5,
       "minPurchase": 10,
       "status": "suspended",
       "note": "纳指老牌产品",
@@ -294,7 +294,7 @@
       "shareClass": "A",
       "feeRate": 0.6,
       "custodyFee": 0.25,
-      "dailyLimit": 0,
+      "dailyLimit": 10,
       "minPurchase": 10,
       "status": "suspended",
       "note": "标普500，费率较低",
@@ -508,7 +508,7 @@
       "indexGroup": "GLOBAL"
     }
   ],
-  "_lastUpdated": "2026-12-14",
+  "_lastUpdated": "2026-12-16",
   "_updateNote": "Added indexGroup for dedup + contrarian scoring",
-  "_purchaseAvailabilityUpdatedAt": "2026-12-14T15:24:22.236Z"
+  "_purchaseAvailabilityUpdatedAt": "2026-12-16T04:04:48.003Z"
 }

@@ -7,8 +7,7 @@
   "asOf": "2026-12-16",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "RISK_ANCHOR_DRAWDOWN_15",
-    "PURCHASE_AVAILABILITY_STALE"
+    "RISK_ANCHOR_DRAWDOWN_15"
   ],
   "dataFreshness": {
     "status": "FRESH",
@@ -460,8 +459,8 @@
     "marketTemperature": 50,
     "overheatReduced": false
   },
-  "decisionMode": "DATA_BLOCKED",
-  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
+  "decisionMode": "RISK_STOP",
+  "blockedStage": "RISK_DRAWDOWN_STOP",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
