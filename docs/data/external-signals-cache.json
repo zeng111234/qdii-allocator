@@ -3,122 +3,126 @@
   "sourceUrl": "https://x.com/aleabitoreddit",
   "fetchUrl": "https://my-rsshub-z6ig.onrender.com/twitter/user/aleabitoreddit",
   "status": "ok",
-  "fetchedAt": "2026-11-13T07:42:46.212Z",
+  "fetchedAt": "2026-12-16T12:10:13.913Z",
   "items": [
    {
-    "title": "I’m sorry but why are we letting the future of $NVDA and American semiconductors Be decided by board members with experience from Taco Bell and the N...",
-    "text": "I’m sorry but why are we letting the future of $NVDA and American semiconductors Be decided by board members with experience from Taco Bell and the NFL",
-    "time": "Thu, 12 Nov 2026 21:33:56 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120993521289326858",
+    "title": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit in...",
+    "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. The vertical integration trend is unholy following $MRVL + $LITE. OmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company with $5.6m 2025 revenue, valued at $279M in June): Combines TIAs, drivers + CW lasers into one company. $STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue): Combines modulators, TIAs, PDs, PIC design/testing, packaging + now CW lasers. The hilarious thing was Almae was valued closer to ~$56m last year, but licensing their CW IP/manufacturing process commands much higher valuations than their actual business (not including their 100G EML side to Accelink) Since $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even have meaningful capacity online or qualified). And that multi-billion dollar Amazon deal as a speculative model generates ~$350m -> $700m revenue annually (off ~45%-50% gross margins). _ Also for the people saying $LITE / $COHR is now competing with $STM: $LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. Lower range, sure; but it's more likely Almae has 70mW-100mW CW lasers capabilities, and 200mW in development. But STM could head in that direction. TLDR: - Even likely before production qualification or capacity comes online, hyperscalers are signing multi-billion dollar LTAs just to secure future laser capacity coming online in a bottleneck. - Hyperscalers multi-source so this would likely be a growing trend for other suppliers - Upstream laser suppliers are more strategically valuable than what markets are pricing in, given either vertical integration potential + or potential to scale revenue independently (if they have financing for capacity expansion). Serenity: Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company) -> Then goes and signs multi billion dollar laser agreement with Amazon LOL",
+    "time": "Wed, 16 Dec 2026 11:39:46 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2133165183002648984",
     "source": "x-rsshub"
    },
    {
-    "title": "Former $NVDA CEO had a relationship with a second employee per Reuters. What is this timeline",
-    "text": "Former $NVDA CEO had a relationship with a second employee per Reuters. What is this timeline",
-    "time": "Thu, 12 Nov 2026 19:36:39 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120964006328566047",
+    "title": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing...",
+    "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company) -> Then goes and signs multi billion dollar laser agreement with Amazon LOL And... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for lasers would accelerate. We'll see what gets announced later but this is exciting!",
+    "time": "Wed, 16 Dec 2026 08:22:44 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2133115598767014310",
     "source": "x-rsshub"
    },
    {
-    "title": "Senior White House officials are discussing whether Commerce Secretary Howard Lutnick should be pushed out as well. Following $NVDA CEO controversy an...",
-    "text": "Senior White House officials are discussing whether Commerce Secretary Howard Lutnick should be pushed out as well. Following $NVDA CEO controversy and his handling of China export controls (Reuters). Hard to believe Washington didn’t have a role to play on Jensen Huang’s departure.",
-    "time": "Thu, 12 Nov 2026 18:40:17 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120949820684972421",
+    "title": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: - We're seeing increasing optical pump...",
+    "text": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: - We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with ceramics. With players like RF Materials (327260) in KR that was speculated to be sole source to $LITE; heavily exposed to this sector. RF also cited rising material costs, so you can go upstream further. - $TSM 10% mature node price hikes recently (Powerchip also following suit for 2027). - MLCC pricing increase per Murata (Nikkei today), getting hiked further via distributors. - Glass cloth up 12-14% M/M (shortages across the board) for certain types. - Memory packaging substrates getting hiked further (eg. 15% for DDR5) despite certain DRAM spot declining. - And related ABF adjacent discussions into 2032 now (5Y from 2028), moreso demand visibility but they're also getting price hiked into 2027. - If you look at traditional PCB price hikes for some Taiwanese suppliers it's looks very silly. So we'll likely see a divergence in certain components acceleration despite the overall selloff. When you're seeing LTAs in 2032 for ABF, LTAs into 2030 for UHP lasers, LTAs extending into 2035 for certain memory types; and then the look at the components used for them, implied durability of demand for those also gets extended (eg. InP substrates) Of course some bottlenecks ease over time, so capacity expansion dynamics are really nuanced. But for ones that are hard to substitute out, I don't quite think it's all over in 2027 like what markets are indiscriminately pricing in now. And of course there's going to be newfound demand for stuff like GaAs substrates for certain VCSEL in 2028; glass substrates past 2028; and new supply chain bottlenecks emerge like maybe SOA idk. But I expect nuances for more established ones will pronounced as certain earnings continue to accelerate. Serenity: Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering. Physical AI supply",
+    "time": "Wed, 16 Dec 2026 07:52:57 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2133108103407362424",
     "source": "x-rsshub"
    },
    {
-    "title": "I have no confidence in the future of $NVDA after Jensen’s resignation. Beyond the next couple years of existing revenue + roadmaps. Without Jensen’...",
-    "text": "I have no confidence in the future of $NVDA after Jensen’s resignation. Beyond the next couple years of existing revenue + roadmaps. Without Jensen’s visionary leadership that previously set them ahead of $AMD to Broadcom It’s don’t find Nvidia compelling in the long horizon",
-    "time": "Thu, 12 Nov 2026 18:13:37 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120943109505008055",
+    "title": "Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying ...",
+    "text": "Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in this environment. AOI is a $2.8B company with: - $1.5B minimum 800G minimum comment for 2027 alone - $700m laser commitments for 2028-2029 (CPO/NPO) - $1B-$1.5B in new 1.6T LTAs - $10B+ in 4 year demand forecasted from 1 hyperscaler alone From just 1-2 quarters (with likely more coming). As of December, customers were pressuring AOI to expand capacity faster. With additional tailwinds, like potential restrictions on 3.2T+ on Innolight / Eoptolink / Chinese companies that should give premiums to Western supply chains. The underlying demand for optics and margin expansions looks riduclous on paper, relative to valuations And it's a great read through on all the lasers, InP substrates, TIAs, DSPs, needed for all that transceiver fulfillment. But compared to Coherent being financed through their own cash flow / $NVDA private placements / customer prepayments. Lumentum being financed $NVDA private placements / hyperscalers paying for capacity expansion / prepayments. It's frankly disappointing to look at AOI and see them transferring expansion risks to public markets, by repeatedly diluting -> running ATM offerings. Even AOI relies on prepayments to secure upstream component supply; but can't get them for their own laser/transceiver expansion. I think companies like $NBIS that moved to 100%+ capex prepayments starting Q3; companies like $COHR (with customer prepayments); certain laser suppliers (with customer equity investments for expansion); got this right. How AI companies finance growth is going to be extremely selective moving forward in 2027 and it will probably be a large part of how public markets value companies (along with who the counterparty demand are coming from eg. hyperscalers). jian: @aleabitoreddit @GalV19634050 aaoi $10 stock",
+    "time": "Wed, 16 Dec 2026 06:57:32 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2133094156968874102",
     "source": "x-rsshub"
    },
    {
-    "title": "$NVDA Jensen Huang has now resigned. Despite the overwhelming support worldwide and from his employees. This is an end of an era for Nvidia.",
-    "text": "$NVDA Jensen Huang has now resigned. Despite the overwhelming support worldwide and from his employees. This is an end of an era for Nvidia. Serenity: Okay, let’s gauge individual investor and public sentiment independently. Should Jensen Huang remain CEO of $NVDA?",
-    "time": "Thu, 12 Nov 2026 13:56:21 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120878368975618315",
+    "title": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chain...",
+    "text": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Planet Labs and others seem to be cratering. Physical AI supply chains have shown signs of recovery, as seen with Agility, Taiwanese/Korean component suppliers, while the most interesting companies are still private. But vast majority of the market as seen with bigger names from Netflix/Uber have seen multi-month selling, digital assets/certain fintech have seen a crash, compute buildout supply chains has been a disaster to watch. $NVDA collapsing 50% in the past 2 months this is pretty crazy, with some of their supply chains going down more Year end dynamics certainly accelerates selloffs from certain higher beta losers with tax harvesting. Substantial parts of it feels like short term basket narrative trading + capitulation + deleveraging, over fundamental growth (with real risks involved, such as self-fulfilling issues with financing) Slap microfilm, cybersecurity onto Kodak and it gets added to the post quantum cryptography narrative. Slap “compute buildout” onto any stock that’s adjacent and you see further selling despite further acceleration. Market is kinda swing trader + turn your brain off narrative trade heaven since nuances are going to be missed. But in terms of underlying demand curves for next few years despite valuation collapse: I’d argue photonics still remains #1, largely dependent on how they finance growth. Long term robotics and space is where the future is heading. Degenerate Speculator: This is one of the worst markets that I can remember. Every asset is going down concurrently, save discount retailers. Good news is ignored, bad news is magnified, and every rally is sold off immediately. Don’t really see any opportunities to make money.",
+    "time": "Wed, 16 Dec 2026 05:38:17 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2133074211463913858",
     "source": "x-rsshub"
    },
    {
-    "title": "Regarding $NBIS earnings results: To show you how fast they're growing... from Q2 to Q3: Revenue: $582.3M -> $980.8M (+68% QoQ) Adjusted EBITDA: $236....",
-    "text": "Regarding $NBIS earnings results: To show you how fast they're growing... from Q2 to Q3: Revenue: $582.3M -> $980.8M (+68% QoQ) Adjusted EBITDA: $236.2M -> $465.8M (+97% QoQ) AI cloud adj. EBITDA margin: 49.7% -> 53.2% Net Income: −$190.4M -> −$37.5M ARR has reached $6.4B at the end of Sep. In terms of management commentary: - Since start of Q3, Nebius signed $12B+ of new contracts - Average GPU pricing rose 20%+ sequentially, payback shortened from 22M -> 19M - On Q3 deals, prepayments covered 100% of associated capex, up from 50–60% in Q2 (insane for financing) - Contract value per MW exceeded $25M+ from Q3 up from ~$20M Q2 - 5GW contracted power year end With $10B of committed customer prepayments in 2026 and $17B-$20B in 2027. Now, prepayments and borrowing against existing contracts covers ~75-85% of 2027 capex. On subsidiaries: 1. Avride - 250 autonomous vehicles fleet, over 100,000 passenger rides (with companies like $UBER). Fully driverless robotaxi targeted H1 2027. 2. Toloka - Revenue doubled sequentially 3. Enterprise cloud - Databricks and Datadog selected Neibus. Along with a new agreement with Snowflake. 4. Tavily - Over 3M developers now with $IBM post-training a core partner. 5. ClickHouse - Nothing about new secondary valuations, but we can see valuations growing 6. TokenFactory - Contract value grew 17x sequentially The primary negative I saw was that 2026 guidance is now on the lower end (near ~$3B), due to $MSFT capacity deliveries slipping to Q2 2027. Apparently there was an execution miss with a third party partner DataOne. Temporary generators were retired amid permitting issues before enough $BE fuel cell capacity came online. Capex also increased in 2026 from $20B-$25B to $27B, while revising revenue expectations downward. So near-term unfortunate headwinds kinda reminiscent of AOI earnings; however long term I think Nebius will take care of you. For 2027 outlook: - $12-13 billion revenue, capex of $40-45 billion, pre-tax breakeven by the end of 2027. Very operationally bullish, as seen with prepayments covering capex, GPU premiums increasing. Main downside is near-term execution risk from third parties, causing near-term delays and revenue recognition. Great quarter from Nebius overall.",
-    "time": "Thu, 12 Nov 2026 13:09:47 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120866647930187882",
+    "title": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase options. Cool to see Flat...",
+    "text": "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase options. Cool to see Flatellite start to scale before Neutron medium lift in 2027… Rocketlab is probably one of the most unique companies out there",
+    "time": "Mon, 14 Dec 2026 13:57:49 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2132475146422391275",
     "source": "x-rsshub"
    },
    {
-    "title": "Okay, let’s gauge individual investor and public sentiment independently. Should Jensen Huang remain CEO of $NVDA?",
-    "text": "Okay, let’s gauge individual investor and public sentiment independently. Should Jensen Huang remain CEO of $NVDA?",
-    "time": "Thu, 12 Nov 2026 10:14:58 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120822653997261079",
+    "title": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first acro...",
+    "text": "I've been waiting for 2027 to share a new cycle of information discovery! That aside, I think there's going to be downstream OpenAI winners first across each sector first: Such your Chai Discovery/Isomorphic Labs in biotech or Unitree/Physical Intelligence for robotics (just random examples). Your upstream bottlenecks dynamics are slightly different though: - Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up. Humanoids are still actively evolving like Optimus, removing many players in the supply chain (eg. rare earth motor substitution) + vertical integration (eg. Tesla buying up German manufacturers like EMAG). Or VLAs apparently getting cooked recently and affecting some private companies. While substitution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. - Biotech is pretty hilarious, given there's random bottlenecks like research monkeys but much more opaque exposure in HK. I've talked about game theory a lot with some frontier biotech researchers in random things like reagents; but it's not quite the same dynamic as hyperscaler/Nvidia hoarding lasers/substrates. Since they told me medicine was collaborative and medical field would be pissed off at your frontier labs. But lot of reoccurring themes like China rare earth export controls affecting Korean actuator companies like Robotis; or biological export controls to US. Lot of nuance, but I'll share my research in 2027! (still think optical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates). Jenny: @aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现",
+    "time": "Mon, 14 Dec 2026 08:11:26 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2132387979599712460",
     "source": "x-rsshub"
    },
    {
-    "title": "I disagree, Jensen Huang is practically irreplaceable from $NVDA. And it's like if you took out Elon from $TSLA, the valuation and confidence in the c...",
-    "text": "I disagree, Jensen Huang is practically irreplaceable from $NVDA. And it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. The foresight to bet on CUDA before AI took off, build the Neocloud ecosystem... The move to secure critical supply chain capacity years ahead of demand, and sell rack-scale systems (with CPUs, networking, etc). Turn the ASIC threat into another opportunity by investing in $MRVL, MediaTek, to compete against $AVGO. Bringing them all into Nvidia's NVLink ecosystem... Is absolutely insane foresight. Jensen practically architected both the financial and industrial ecosystem surrounding the current AI trade. Jensen took Nvidia from a startup to a $5T+ company, and the fact he managed to keep growing that with projected FY2028 70% constrained forward growth... at these levels. Is equally as absurd. I normally don't post negative things about companies... but even if you don't see material revenue or roadmap changes in the next 2 years. Ousting the face of the AI trade and a technology visionary might spell disaster for Nvidia long term. Darryn Kemper: @aleabitoreddit Surely this is a bit dramatic. Nvidia as a company shouldn't fail and just stop without him. I'm sure there are extremely competent people and co-leaders that have been instrumental in getting the company to where it is. They not just going to stop without him?",
-    "time": "Thu, 12 Nov 2026 08:38:25 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120798356205093139",
+    "title": "All right time to do some crowdsourcing for research: - What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanov...",
+    "text": "All right time to do some crowdsourcing for research: - What’s your favorite private company that you can’t invest in yet? (Eg. Isomorphic, Sambanova, Highlanders, Relativity Space etc) - What public company do you think markets don’t know about yet? Just curious, some of my followers are really smart!",
+    "time": "Sat, 12 Dec 2026 13:12:58 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2131739085182235127",
     "source": "x-rsshub"
    },
    {
-    "title": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\" Wow, Jensen really took one for the team just to generate ...",
-    "text": "\"Chinese AI firms rush to secure $NVDA chip capacity as spy scandal stirs fear of US curbs\" Wow, Jensen really took one for the team just to generate more GPU and Neocloud demand",
-    "time": "Thu, 12 Nov 2026 08:15:38 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120792625477468583",
+    "title": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%. US hyperscalers from $GOOGL to $AMZN likely see a simi...",
+    "text": "Elon Musk has now stated that the probability of Artificial Superintelligence by 2028 is ~100%. US hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: So I think the world will enter into the Golden Era of Bottlenecks as the richest companies in the world fight over the same limited components... that start to converge across compute buildouts, space, physical AI, to medical discovery. Serenity: Elon suggested memory prices are more durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc) - Google pursuing memory LTAs",
+    "time": "Sat, 12 Dec 2026 11:08:57 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2131707875428831390",
     "source": "x-rsshub"
    },
    {
-    "title": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures. The same way $TSLA and SpaceX stood up fo...",
-    "text": "All I’m going to say is that I hope board of $NVDA stands by Jensen, despite media and political pressures. The same way $TSLA and SpaceX stood up for Elon Musk around similar allegations. The AI trade won’t end off this but for Nvidia’s best interest, he should remain CEO. Otherwise I see Nvidia’s valuation crashing due to extreme uncertainty, with a lot of capital rotating to $AMD and other competitors.",
-    "time": "Wed, 11 Nov 2026 23:20:58 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120658071274013137",
+    "title": "フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。 以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHi...",
+    "text": "フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。 以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHighlandersのヒューマノイドを見て、その思いがさらに強まりました。 日本のヒューマノイド産業には大きな可能性を感じています！ Rikuo: Highlandersの国産ヒューマノイド",
+    "time": "Sat, 12 Dec 2026 04:16:34 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2131604098348900376",
     "source": "x-rsshub"
    },
    {
-    "title": "I don’t know what’s happening anymore",
-    "text": "I don’t know what’s happening anymore Serenity: Holy crap, why does $NVDA nonstop TMZ scandals keep getting “leaked” left and right. The cluster of news coming out about Jensen feel extremely bizarre.",
-    "time": "Wed, 11 Nov 2026 22:51:35 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120650676762181843",
+    "title": "OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date. Also just now, OpenAI signaled H1 2027 IPO following $AN...",
+    "text": "OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date. Also just now, OpenAI signaled H1 2027 IPO following $ANT per BI. Maybe Astra sees market conditions favorable entering next year?",
+    "time": "Sat, 12 Dec 2026 01:44:15 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2131565766101307670",
     "source": "x-rsshub"
    },
    {
-    "title": "Holy crap, why does $NVDA nonstop TMZ scandals keep getting “leaked” left and right. The cluster of news coming out about Jensen feel extremely biza...",
-    "text": "Holy crap, why does $NVDA nonstop TMZ scandals keep getting “leaked” left and right. The cluster of news coming out about Jensen feel extremely bizarre.",
-    "time": "Wed, 11 Nov 2026 22:41:38 GMT",
-    "link": "https://x.com/aleabitoreddit/status/2120648172192378945",
+    "title": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent an...",
+    "text": "Elon suggested memory prices are more durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs with Samsung / SK Hynix into 2035 (source: KeyBanc) - Google pursuing memory LTAs into 2035. - Existing hyperscaler LTAs into 2030 w/ Micron + Samsung Electronics, with price floors. - Apple looking for multi-year DRAM agreement for 4-5Y with Samsung Electronics just last month It doesn't look anyone is actually confident about future supply (and subsequent prices normalizing); Chinese big tech and Apple procurement patterns speak wonders here despite all the narratives flying around. Regardless, even if gross margins moderate, I'd expect duration of high earnings to matter more to memory makers on the longer horizon. Valuations dropping tend to make their buybacks more impactful. Elon: \"The PE ratios of memory makers suggest that [RAM price will fall] will happen, but the market is often wrong\"",
+    "time": "Fri, 11 Dec 2026 00:23:51 GMT",
+    "link": "https://x.com/aleabitoreddit/status/2131183143814357063",
     "source": "x-rsshub"
    }
   ],
   "themeScores": {
    "nasdaq": {
-    "score": 3,
+    "score": 0.75,
     "matches": [
-     "nvda",
-     "semiconductor",
-     "nvidia",
      "ai",
-     "chip"
+     "chip",
+     "nvda",
+     "tesla",
+     "nvidia",
+     "apple"
     ]
    },
    "sp500": {
-    "score": 0.25,
+    "score": 0.5,
     "matches": [
-     "spy"
+     "equity"
     ]
    },
    "biotech": {
-    "score": 0,
-    "matches": []
+    "score": -0.75,
+    "matches": [
+     "biotech"
+    ]
    },
    "reit": {
     "score": 0,
     "matches": []
    },
    "hongkong": {
-    "score": 0.25,
+    "score": 0.5,
     "matches": [
-     "china"
+     "china",
+     "hk"
     ]
    },
    "oil": {
@@ -126,135 +130,267 @@
     "matches": []
    },
    "commodities": {
-    "score": 0,
-    "matches": []
+    "score": 0.25,
+    "matches": [
+     "gold"
+    ]
    },
    "bonds": {
-    "score": 0,
-    "matches": []
+    "score": 0.5,
+    "matches": [
+     "duration"
+    ]
    },
    "globalTech": {
-    "score": 0.75,
+    "score": 0,
     "matches": [
-     "semiconductor",
      "ai",
-     "cloud",
-     "technology",
      "chip"
     ]
    }
   },
   "tickerOpinions": [
    {
-    "ticker": "NVDA",
-    "mentions": 22,
+    "ticker": "STM",
+    "mentions": 6,
     "snippets": [
-     "ry but why are we letting the future of $NVDA and American semiconductors Be decided by board members with experience from Taco Bell and the N... I’m sorry but",
-     "ry but why are we letting the future of $NVDA and American semiconductors Be decided by board members with experience from Taco Bell and the NFL"
+     ", drivers + CW lasers into one company. $STM -> Buys Almae (70mW, 100mW) CW licenses + manufacturing capabilities in December for $300m ($11.9M in 2025 revenue)",
+     "their 100G EML side to Accelink) Since $STM proceeded to sign a multi-billion dollar contract agreements with AWS afterward for CW lasers (before they even hav"
     ],
     "sentiment": "bullish"
    },
    {
-    "ticker": "TSLA",
+    "ticker": "AMZN",
+    "mentions": 5,
+    "snippets": [
+     "gns multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing capabilities today (a t",
+     "gns multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing... Woahhh $STM signs mu"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "LITE",
     "mentions": 4,
     "snippets": [
-     "And it's like if you took out Elon from $TSLA, the valuation and confidence in the c... I disagree, Jensen Huang is practically irreplaceable from $NVDA. And it",
-     "And it's like if you took out Elon from $TSLA, the valuation and confidence in the company would collapse. The foresight to bet on CUDA before AI took off, buil"
+     "ation trend is unholy following $MRVL + $LITE. OmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser company",
+     "margins). _ Also for the people saying $LITE / $COHR is now competing with $STM: $LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "COHR",
+    "mentions": 3,
+    "snippets": [
+     "). _ Also for the people saying $LITE / $COHR is now competing with $STM: $LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LT",
+     "OHR is now competing with $STM: $LITE / $COHR are focusing heavily toward 400mW+ and higher ranges, Coherent's $20B LTA was grounded in 400mW as on example. Low"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "IAM",
+    "mentions": 3,
+    "snippets": [
+     "what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chains I’ve tracked outperformed, while",
+     "what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chain... Depends on sector; from what I"
+    ],
+    "sentiment": "bearish"
+   },
+   {
+    "ticker": "LAES",
+    "mentions": 3,
+    "snippets": [
+     "ry like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chains I’ve tracked outperformed, while more popular space names AST/Pl",
+     "ry like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chain... Depends on sector; from what I’m seeing biotech discovery like"
+    ],
+    "sentiment": "bearish"
+   },
+   {
+    "ticker": "NVDA",
+    "mentions": 3,
+    "snippets": [
+     "financed through their own cash flow / $NVDA private placements / customer prepayments. Lumentum being financed $NVDA private placements / hyperscalers paying",
+     "er prepayments. Lumentum being financed $NVDA private placements / hyperscalers paying for capacity expansion / prepayments. It's frankly disappointing to look"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "MU",
+    "mentions": 3,
+    "snippets": [
+     "s are more durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent and ByteDance, now pursuing Korean memo",
+     "s are more durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent an... Elon suggested memory prices are"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "SKHY",
+    "mentions": 3,
+    "snippets": [
+     "ore durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent and ByteDance, now pursuing Korean memory LTAs",
+     "ore durable than markets expect ($MU to $SKHY). If we look at the actual procurement patterns: - Alibaba, Tencent an... Elon suggested memory prices are more du"
+    ],
+    "sentiment": "bullish"
+   },
+   {
+    "ticker": "ANT",
+    "mentions": 3,
+    "snippets": [
+     "フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。 以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHi... フィジカルAIの $ANT / ChatGPTモーメントはも",
+     "ましたが、先日、東京のSEMICON JapanでHi... フィジカルAIの $ANT / ChatGPTモーメントはもうすぐ来ると思います。 以前Unitreeのヒューマノイドを見た時もそう感じましたが、先日、東京のSEMICON JapanでHighlandersのヒューマノイドを見て、その思いがさらに強まりまし"
     ],
     "sentiment": "neutral"
    },
    {
-    "ticker": "AMD",
+    "ticker": "SIVE",
     "mentions": 2,
     "snippets": [
-     "rship that previously set them ahead of $AMD to Broadcom It’s don’t find Nvidia compelling in the long horizon",
-     "inty, with a lot of capital rotating to $AMD and other competitors."
+     "th Amazon LOL And... this is why I like $SIVE implications, when they say they're scaling to $1.5 - $2B in laser capacity. I did say hyperscaler procurement for",
+     "tical supercycle is just beginning with $SIVE with lasers to $AXTI with substrates). Jenny: @aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医"
     ],
     "sentiment": "neutral"
    },
    {
-    "ticker": "NBIS",
+    "ticker": "AAOI",
     "mentions": 2,
     "snippets": [
-     "Regarding $NBIS earnings results: To show you how fast they're growing... from Q2 to Q3: Revenue: $582.3M -> $980.8M (+68% QoQ) Ad",
-     "oQ) Adjusted EBITDA: $236.... Regarding $NBIS earnings results: To show you how fast they're growing... from Q2 to Q3: Revenue: $582.3M -> $980.8M (+68% QoQ) Ad"
+     "othing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying ... Nothing",
+     "othing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in t"
     ],
-    "sentiment": "bearish"
+    "sentiment": "bullish"
    },
    {
-    "ticker": "UBER",
-    "mentions": 1,
+    "ticker": "RKLB",
+    "mentions": 2,
     "snippets": [
-     "00 passenger rides (with companies like $UBER). Fully driverless robotaxi targeted H1 2027. 2. Toloka - Revenue doubled sequentially 3. Enterprise cloud - Datab"
+     "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase",
+     "rchase options. Cool to see Flat... Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase"
     ],
-    "sentiment": "bearish"
+    "sentiment": "neutral"
    },
    {
-    "ticker": "IBM",
-    "mentions": 1,
+    "ticker": "VSAT",
+    "mentions": 2,
     "snippets": [
-     "4. Tavily - Over 3M developers now with $IBM post-training a core partner. 5. ClickHouse - Nothing about new secondary valuations, but we can see valuations gro"
+     "Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase options. Cool to see Flat... O",
+     "t... Ooo $RKLB lands a $591M order with $VSAT for its Flatellite program. Viasat also has an additional $1B in satellite purchase options. Cool to see Flatellit"
     ],
-    "sentiment": "bearish"
+    "sentiment": "neutral"
    },
    {
-    "ticker": "MSFT",
-    "mentions": 1,
+    "ticker": "GOOGL",
+    "mentions": 2,
     "snippets": [
-     "ow on the lower end (near ~$3B), due to $MSFT capacity deliveries slipping to Q2 2027. Apparently there was an execution miss with a third party partner DataOne"
+     "by 2028 is ~100%. US hyperscalers from $GOOGL to $AMZN likely see a simi... Elon Musk has now stated that the probability of Artificial Superintelligence by 20",
+     "by 2028 is ~100%. US hyperscalers from $GOOGL to $AMZN likely see a similar vision (maybe different timeframe) as well: So I think the world will enter into th"
     ],
-    "sentiment": "bearish"
-   },
-   {
-    "ticker": "BE",
-    "mentions": 1,
-    "snippets": [
-     "ed amid permitting issues before enough $BE fuel cell capacity came online. Capex also increased in 2026 from $20B-$25B to $27B, while revising revenue expectat"
-    ],
-    "sentiment": "bearish"
+    "sentiment": "neutral"
    },
    {
     "ticker": "MRVL",
     "mentions": 1,
     "snippets": [
-     "nto another opportunity by investing in $MRVL, MediaTek, to compete against $AVGO. Bringing them all into Nvidia's NVLink ecosystem... Is absolutely insane fore"
+     "l integration trend is unholy following $MRVL + $LITE. OmniVision -> Buys Casela for $1.2 Billion for 75mW, 100mW, 200mW capabilities in December (Chinese laser"
     ],
     "sentiment": "bullish"
    },
    {
-    "ticker": "AVGO",
+    "ticker": "CIEN",
     "mentions": 1,
     "snippets": [
-     "in $MRVL, MediaTek, to compete against $AVGO. Bringing them all into Nvidia's NVLink ecosystem... Is absolutely insane foresight. Jensen practically architecte"
+     "ing optical pump laser bottlenecks (eg. $CIEN confirmed price hikes + constraints recently) along with ceramics. With players like RF Materials (327260) in KR t"
+    ],
+    "sentiment": "bearish"
+   },
+   {
+    "ticker": "TSM",
+    "mentions": 1,
+    "snippets": [
+     "osts, so you can go upstream further. - $TSM 10% mature node price hikes recently (Powerchip also following suit for 2027). - MLCC pricing increase per Murata ("
+    ],
+    "sentiment": "bearish"
+   },
+   {
+    "ticker": "NBIS",
+    "mentions": 1,
+    "snippets": [
+     "eiver expansion. I think companies like $NBIS that moved to 100%+ capex prepayments starting Q3; companies like $COHR (with customer prepayments); certain laser"
     ],
     "sentiment": "bullish"
+   },
+   {
+    "ticker": "SNDK",
+    "mentions": 1,
+    "snippets": [
+     "lightly different though: - Compared to $SNDK type ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volume"
+    ],
+    "sentiment": "neutral"
+   },
+   {
+    "ticker": "TSLA",
+    "mentions": 1,
+    "snippets": [
+     "e ASP hikes, we probably see a lot more $TSLA type humanoid component ASPs like actuators collapse while volumes go up. Humanoids are still actively evolving li"
+    ],
+    "sentiment": "neutral"
+   },
+   {
+    "ticker": "SOI",
+    "mentions": 1,
+    "snippets": [
+     "titution risk seems lower in semis like $SOI monopoly chokepoints when you look at the next few years in the future. - Biotech is pretty hilarious, given there'"
+    ],
+    "sentiment": "neutral"
+   },
+   {
+    "ticker": "AXTI",
+    "mentions": 1,
+    "snippets": [
+     "ust beginning with $SIVE with lasers to $AXTI with substrates). Jenny: @aleabitoreddit 我很早关注你了，在光模块板块之前你研究过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上"
+    ],
+    "sentiment": "neutral"
+   },
+   {
+    "ticker": "KNSA",
+    "mentions": 1,
+    "snippets": [
+     "过电池新能源板块。现在能不能换个赛道，像发现axti一样研究一下医疗生物赛道，从$KNSA作为起点开始挖掘上下游吧，期待你的发现"
+    ],
+    "sentiment": "neutral"
+   },
+   {
+    "ticker": "AN",
+    "mentions": 1,
+    "snippets": [
+     ", OpenAI signaled H1 2027 IPO following $AN... OpenAI’s GPT-6.3 Astra is probably the best model for financial research I’ve used to date. Also just now, OpenAI"
+    ],
+    "sentiment": "neutral"
    }
   ],
   "opinionSummaries": [
    {
-    "time": "Thu, 12 Nov 2026 21:33:56 GMT",
-    "text": "I’m sorry but why are we letting the future of $NVDA and American semiconductors Be decided by board members with experience from Taco Bell and the NFL",
-    "tickers": "$NVDA"
+    "time": "Wed, 16 Dec 2026 11:39:46 GMT",
+    "text": "I think today's acquisition + subsequent Amazon multi-billion dollar LTA shows why the world's most strategically valuable + scalable companies sit inside upstream laser companies. The vertical integr...",
+    "tickers": ""
    },
    {
-    "time": "Thu, 12 Nov 2026 19:36:39 GMT",
-    "text": "Former $NVDA CEO had a relationship with a second employee per Reuters. What is this timeline",
-    "tickers": "$NVDA"
+    "time": "Wed, 16 Dec 2026 08:22:44 GMT",
+    "text": "Woahhh $STM signs multi-billion dollar agreement with $AMZN (AWS) for InP CW DFB lasers. -> STM announced the acquisition of Almae laser manufacturing capabilities today (a tiny EU optical company) ->...",
+    "tickers": "$STM, $AMZN"
    },
    {
-    "time": "Thu, 12 Nov 2026 18:40:17 GMT",
-    "text": "Senior White House officials are discussing whether Commerce Secretary Howard Lutnick should be pushed out as well. Following $NVDA CEO controversy and his handling of China export controls (Reuters)....",
-    "tickers": "$NVDA"
+    "time": "Wed, 16 Dec 2026 07:52:57 GMT",
+    "text": "Including optics, I think we'll see acceleration in certain AI-adjacent bottlenecks despite valuation declines: - We're seeing increasing optical pump laser bottlenecks (eg. $CIEN confirmed price hike...",
+    "tickers": "$CIEN"
    },
    {
-    "time": "Thu, 12 Nov 2026 18:13:37 GMT",
-    "text": "I have no confidence in the future of $NVDA after Jensen’s resignation. Beyond the next couple years of existing revenue + roadmaps. Without Jensen’s visionary leadership that previously set them ahea...",
-    "tickers": "$NVDA"
+    "time": "Wed, 16 Dec 2026 06:57:32 GMT",
+    "text": "Nothing about future prices, but I think $AAOI is a good lesson to public AI companies that how you finance growth matters just as much as underlying demand in this environment. AOI is a $2.8B company...",
+    "tickers": "$AAOI"
    },
    {
-    "time": "Thu, 12 Nov 2026 13:56:21 GMT",
-    "text": "$NVDA Jensen Huang has now resigned. Despite the overwhelming support worldwide and from his employees. This is an end of an era for Nvidia. Serenity: Okay, let’s gauge individual investor and public ...",
-    "tickers": "$NVDA"
+    "time": "Wed, 16 Dec 2026 05:38:17 GMT",
+    "text": "Depends on sector; from what I’m seeing biotech discovery like $IAM and cybersecurity/PQC like $LAES or EMemory has outperformed. SpaceX supply chains I’ve tracked outperformed, while more popular spa...",
+    "tickers": "$IAM, $LAES"
    }
   ],
   "attempts": [
@@ -264,5 +400,5 @@
    }
   ]
  },
- "cachedAt": 1794555766213
+ "cachedAt": 1797423013915
 }
