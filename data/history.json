@@ -6666,7 +6666,7 @@
           "holdingDays": 126,
           "medianExcess12Week": -5.1,
           "drawdownGapPercentagePoints": -32.93,
-          "shadowWeeks": 12,
+          "shadowWeeks": 11,
           "hardRiskViolations": 0,
           "feesIncluded": true,
           "qdiiLagIncluded": true,
