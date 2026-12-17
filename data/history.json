@@ -5692,7 +5692,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -2.79,
-          "followUp10dReturn": null
+          "followUp10dReturn": -4.51
         },
         {
           "rank": 2,
@@ -5703,7 +5703,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -1.91,
-          "followUp10dReturn": null
+          "followUp10dReturn": -3.05
         }
       ]
     },
@@ -5814,7 +5814,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -2.38,
-          "followUp10dReturn": null
+          "followUp10dReturn": -2.19
         }
       ]
     },
@@ -6620,7 +6620,7 @@
       ],
       "dataFreshness": {
         "status": "FRESH",
-        "latestNavDate": "2026-12-16",
+        "latestNavDate": "2026-12-17",
         "maxTradingDayLag": 2,
         "observationCount": 24
       },
@@ -6698,22 +6698,24 @@
           "rank": 1,
           "code": "000369",
           "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 77,
-          "suitabilityScore": 77,
+          "score": 73.5,
+          "suitabilityScore": 58.5,
           "proposedAmount": 0,
-          "blockedBy": [],
+          "blockedBy": [
+            "TREND_DETERIORATING"
+          ],
           "followUp5dReturn": null,
           "followUp10dReturn": null
         },
         {
           "rank": 2,
-          "code": "000179",
-          "name": "广发美国房地产A(QDII)",
-          "score": 63.5,
-          "suitabilityScore": 48.5,
+          "code": "017641",
+          "name": "摩根标普500指数(QDII)A",
+          "score": 66.75,
+          "suitabilityScore": 51.75,
           "proposedAmount": 0,
           "blockedBy": [
-            "PORTFOLIO_FULL"
+            "TREND_DETERIORATING"
           ],
           "followUp5dReturn": null,
           "followUp10dReturn": null
