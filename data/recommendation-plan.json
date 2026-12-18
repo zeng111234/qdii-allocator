@@ -4,25 +4,24 @@
   "allocationWeek": "2026-12-14",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "RISK_ANCHOR_DRAWDOWN_15",
-    "NAV_REFRESH_FAILED"
+    "RISK_ANCHOR_DRAWDOWN_15"
   ],
   "dataFreshness": {
     "status": "FRESH",
-    "latestNavDate": "2026-12-17",
+    "latestNavDate": "2026-12-16",
     "maxTradingDayLag": 2,
-    "observationCount": 24
+    "observationCount": 26
   },
   "budget": 0,
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1483.66,
-    "valuedSubtotal": 1483.66,
-    "totalWithCash": 1483.66,
+    "currentValue": 1485.15,
+    "valuedSubtotal": 1485.15,
+    "totalWithCash": 1485.15,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -68,18 +67,18 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.0981,
-    "GROWTH_TECH": 0.6387,
-    "NON_US": 0.2127,
-    "DEFENSIVE": 0.0505,
+    "US_BROAD": 0.098,
+    "GROWTH_TECH": 0.6391,
+    "NON_US": 0.2125,
+    "DEFENSIVE": 0.0504,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.4019,
-    "GROWTH_TECH": -0.2887,
-    "NON_US": -0.1627,
-    "DEFENSIVE": 0.0495,
+    "US_BROAD": 0.402,
+    "GROWTH_TECH": -0.2891,
+    "NON_US": -0.1625,
+    "DEFENSIVE": 0.0496,
     "CASH": 0
   },
   "executionRoutes": [],
@@ -138,35 +137,13 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1563,
+  "riskAnchorDrawdown": -0.1554,
   "marketRanking": [
     {
       "code": "000369",
       "name": "广发全球医疗保健指数人民币(QDII)A",
       "indexGroup": "GLOBAL_MEDICAL",
-      "marketScore": 73.5,
-      "blockedBy": [
-        "TREND_DETERIORATING"
-      ],
-      "channelCount": 1,
-      "routingAlternatives": []
-    },
-    {
-      "code": "017641",
-      "name": "摩根标普500指数(QDII)A",
-      "indexGroup": "SPX500",
-      "marketScore": 66.75,
-      "blockedBy": [
-        "TREND_DETERIORATING"
-      ],
-      "channelCount": 1,
-      "routingAlternatives": []
-    },
-    {
-      "code": "007280",
-      "name": "摩根日本精选股票(QDII)A",
-      "indexGroup": "JAPAN",
-      "marketScore": 66.25,
+      "marketScore": 75,
       "blockedBy": [
         "TREND_DETERIORATING"
       ],
@@ -177,7 +154,7 @@
       "code": "000179",
       "name": "广发美国房地产A(QDII)",
       "indexGroup": "US_REIT",
-      "marketScore": 62.5,
+      "marketScore": 66.25,
       "blockedBy": [
         "PORTFOLIO_FULL"
       ],
@@ -188,7 +165,7 @@
       "code": "019524",
       "name": "华泰柏瑞纳斯达克100指数(QDII)A",
       "indexGroup": "NDX100",
-      "marketScore": 47.25,
+      "marketScore": 53.44,
       "blockedBy": [
         "TREND_DETERIORATING",
         "INDEX_GROUP_LIMIT"
@@ -205,7 +182,7 @@
       "code": "000614",
       "name": "华安德国DAX30A(QDII)",
       "indexGroup": "EUROPE",
-      "marketScore": 46,
+      "marketScore": 50,
       "blockedBy": [
         "TREND_DETERIORATING"
       ],
@@ -216,7 +193,7 @@
       "code": "320013",
       "name": "诺安全球黄金(QDII-FOF)A",
       "indexGroup": "GOLD",
-      "marketScore": 32.75,
+      "marketScore": 36.56,
       "blockedBy": [
         "DRAWDOWN_OVER_20",
         "TREND_DETERIORATING",
@@ -278,6 +255,14 @@
       "latestNavDate": "2026-12-16"
     },
     {
+      "code": "017641",
+      "name": "摩根标普500指数(QDII)A",
+      "blockedBy": [
+        "NOT_BUYABLE"
+      ],
+      "latestNavDate": "2026-12-16"
+    },
+    {
       "code": "019067",
       "name": "博时安盈债券E",
       "blockedBy": [
@@ -292,7 +277,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-15"
+      "latestNavDate": "2026-12-16"
     },
     {
       "code": "040046",
@@ -359,6 +344,14 @@
       "latestNavDate": "2026-12-16"
     },
     {
+      "code": "007280",
+      "name": "摩根日本精选股票(QDII)A",
+      "blockedBy": [
+        "NOT_BUYABLE"
+      ],
+      "latestNavDate": "2026-12-17"
+    },
+    {
       "code": "008763",
       "name": "天弘越南市场股票(QDII)A",
       "blockedBy": [
@@ -423,7 +416,7 @@
       "latestNavDate": "2026-12-16"
     }
   ],
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -463,8 +456,8 @@
     "marketTemperature": 50,
     "overheatReduced": false
   },
-  "decisionMode": "DATA_BLOCKED",
-  "blockedStage": "NAV_REFRESH_FAILED",
+  "decisionMode": "RISK_STOP",
+  "blockedStage": "RISK_DRAWDOWN_STOP",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
