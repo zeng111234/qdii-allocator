@@ -1,117 +1,6 @@
 {
   "records": [
     {
-      "date": "2026-10-08",
-      "strategy": "RecommendationPlan",
-      "planKind": "BASE_RESEARCH",
-      "strategyVersion": "allocation-v2.4-monthly-alpha-gate",
-      "allocationWeek": "2026-10-05",
-      "action": "PAUSE",
-      "budget": 0,
-      "pauseReasons": [
-        "ACCEPTANCE_GATE"
-      ],
-      "dataFreshness": {
-        "status": "FRESH",
-        "latestNavDate": "2026-09-30",
-        "maxTradingDayLag": 2,
-        "observationCount": 25
-      },
-      "signalHealth": {
-        "status": "HEALTHY",
-        "matured": {
-          "count": 0,
-          "winRate": null,
-          "averageReturn": null
-        },
-        "shadow": {
-          "count": 20,
-          "winRate": 40,
-          "averageReturn": 0.02
-        },
-        "evidenceSource": "SHADOW",
-        "breakerTriggered": false,
-        "recovered": false
-      },
-      "liveAcceptance": {
-        "passed": false,
-        "failures": [
-          "WIN_RATE_BELOW_55",
-          "PROFIT_WIN_RATE_NOT_ABOVE_BASELINE",
-          "OUTPERFORMANCE_WIN_RATE_BELOW_55",
-          "AVERAGE_EXCESS_NOT_POSITIVE",
-          "PROFIT_FACTOR_BELOW_1_2",
-          "MEDIAN_EXCESS_NOT_POSITIVE",
-          "HISTORICAL_PURCHASE_AVAILABILITY_UNPROVEN",
-          "MONTHLY_DCA_HOLDOUT_FAILED"
-        ],
-        "metrics": {
-          "rollingWindows": 16,
-          "nonOverlappingWindows": 16,
-          "winRate": 0,
-          "benchmarkWinRate": 75,
-          "outperformanceWinRate": 25,
-          "averageExcessReturn": -5.8,
-          "avgWin": 0,
-          "avgLoss": 0,
-          "profitFactor": 0,
-          "baselineCode": "161125",
-          "holdingDays": 126,
-          "medianExcess12Week": -5.62,
-          "drawdownGapPercentagePoints": -32.93,
-          "shadowWeeks": 9,
-          "hardRiskViolations": 0,
-          "feesIncluded": true,
-          "qdiiLagIncluded": true,
-          "optimizationTrialsReported": true,
-          "historicalPurchaseAvailabilityProven": false,
-          "strategyId": "allocation-v2.4-monthly-alpha-gate",
-          "strategyIdReported": true,
-          "monthlyDcaWindows": 7,
-          "monthlyDcaOutperformanceRate": 100,
-          "monthlyDcaAverageExcessProfit": 36.7,
-          "monthlyDcaTotalExcessProfit": 298.57,
-          "monthlyDcaSameCashFlow": true,
-          "monthlyDcaIndependentHoldoutWindows": 3,
-          "monthlyDcaMinimumIndependentHoldoutWindows": 6,
-          "monthlyDcaHoldoutOutperformanceRate": 100,
-          "monthlyDcaHoldoutAverageExcessProfit": 5.15,
-          "monthlyDcaHoldoutMedianExcessReturn": 0.38,
-          "monthlyDcaExecutionAvailabilityProven": false,
-          "monthlyDcaTotalReturnBasisVerified": true,
-          "monthlyDcaCostsMatch": true,
-          "monthlyDcaLagMatches": true,
-          "monthlyDcaHoldoutPassed": false,
-          "monthlyDcaStrategyId": "monthly-relative-momentum-dca-v1",
-          "strategyEvidenceMatches": false
-        }
-      },
-      "ranked": [
-        {
-          "rank": 1,
-          "code": "017641",
-          "name": "摩根标普500指数(QDII)A",
-          "score": 67.22,
-          "suitabilityScore": 67.22,
-          "proposedAmount": 0,
-          "blockedBy": [],
-          "followUp5dReturn": 0.42,
-          "followUp10dReturn": -1.18
-        },
-        {
-          "rank": 2,
-          "code": "000369",
-          "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 45.55,
-          "suitabilityScore": 45.55,
-          "proposedAmount": 0,
-          "blockedBy": [],
-          "followUp5dReturn": 1.74,
-          "followUp10dReturn": 4.07
-        }
-      ]
-    },
-    {
       "date": "2026-10-09",
       "strategy": "RecommendationPlan",
       "planKind": "BASE_RESEARCH",
@@ -5692,7 +5581,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -0.7,
-          "followUp10dReturn": null
+          "followUp10dReturn": -0.92
         },
         {
           "rank": 2,
@@ -5703,7 +5592,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -1.61,
-          "followUp10dReturn": null
+          "followUp10dReturn": -0.82
         }
       ]
     },
@@ -5803,7 +5692,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -1.69,
-          "followUp10dReturn": null
+          "followUp10dReturn": -0.81
         },
         {
           "rank": 2,
@@ -5814,7 +5703,7 @@
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": -0.85,
-          "followUp10dReturn": null
+          "followUp10dReturn": 1.04
         }
       ]
     },
@@ -6141,7 +6030,7 @@
           "suitabilityScore": 76.25,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 0.9,
           "followUp10dReturn": null
         },
         {
@@ -6154,7 +6043,7 @@
           "blockedBy": [
             "TREND_DETERIORATING"
           ],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 5.88,
           "followUp10dReturn": null
         }
       ]
@@ -6255,7 +6144,7 @@
           "suitabilityScore": 76.5,
           "proposedAmount": 0,
           "blockedBy": [],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 0.97,
           "followUp10dReturn": null
         },
         {
@@ -6268,7 +6157,7 @@
           "blockedBy": [
             "PORTFOLIO_FULL"
           ],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 1.15,
           "followUp10dReturn": null
         }
       ]
@@ -6371,7 +6260,7 @@
           "blockedBy": [
             "TREND_DETERIORATING"
           ],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 0.52,
           "followUp10dReturn": null
         },
         {
@@ -6384,7 +6273,7 @@
           "blockedBy": [
             "TREND_DETERIORATING"
           ],
-          "followUp5dReturn": null,
+          "followUp5dReturn": 1.86,
           "followUp10dReturn": null
         }
       ]
@@ -6715,6 +6604,120 @@
           "name": "华安德国DAX30A(QDII)",
           "score": 44.38,
           "suitabilityScore": 44.38,
+          "proposedAmount": 0,
+          "blockedBy": [],
+          "followUp5dReturn": null,
+          "followUp10dReturn": null
+        },
+        {
+          "rank": 2,
+          "code": "000369",
+          "name": "广发全球医疗保健指数人民币(QDII)A",
+          "score": 65.63,
+          "suitabilityScore": 50.63,
+          "proposedAmount": 0,
+          "blockedBy": [
+            "TREND_DETERIORATING"
+          ],
+          "followUp5dReturn": null,
+          "followUp10dReturn": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "strategy": "RecommendationPlan",
+      "planKind": "BASE_RESEARCH",
+      "strategyVersion": "allocation-v2.4-monthly-alpha-gate",
+      "allocationWeek": "2026-12-21",
+      "action": "PAUSE",
+      "budget": 0,
+      "pauseReasons": [
+        "ACCEPTANCE_GATE",
+        "SIGNAL_BREAKER"
+      ],
+      "dataFreshness": {
+        "status": "FRESH",
+        "latestNavDate": "2026-12-21",
+        "maxTradingDayLag": 2,
+        "observationCount": 26
+      },
+      "signalHealth": {
+        "status": "PAUSE",
+        "matured": {
+          "count": 0,
+          "winRate": null,
+          "averageReturn": null
+        },
+        "shadow": {
+          "count": 20,
+          "winRate": 35,
+          "averageReturn": -0.28
+        },
+        "evidenceSource": "SHADOW",
+        "breakerTriggered": true,
+        "recovered": false
+      },
+      "liveAcceptance": {
+        "passed": false,
+        "failures": [
+          "WIN_RATE_BELOW_55",
+          "PROFIT_WIN_RATE_NOT_ABOVE_BASELINE",
+          "OUTPERFORMANCE_WIN_RATE_BELOW_55",
+          "AVERAGE_EXCESS_NOT_POSITIVE",
+          "PROFIT_FACTOR_BELOW_1_2",
+          "MEDIAN_EXCESS_NOT_POSITIVE",
+          "HISTORICAL_PURCHASE_AVAILABILITY_UNPROVEN",
+          "MONTHLY_DCA_HOLDOUT_FAILED"
+        ],
+        "metrics": {
+          "rollingWindows": 17,
+          "nonOverlappingWindows": 17,
+          "winRate": 0,
+          "benchmarkWinRate": 70.59,
+          "outperformanceWinRate": 29.41,
+          "averageExcessReturn": -5.38,
+          "avgWin": 0,
+          "avgLoss": 0,
+          "profitFactor": 0,
+          "baselineCode": "161125",
+          "holdingDays": 126,
+          "medianExcess12Week": -5.1,
+          "drawdownGapPercentagePoints": -32.93,
+          "shadowWeeks": 12,
+          "hardRiskViolations": 0,
+          "feesIncluded": true,
+          "qdiiLagIncluded": true,
+          "optimizationTrialsReported": true,
+          "historicalPurchaseAvailabilityProven": false,
+          "strategyId": "allocation-v2.4-monthly-alpha-gate",
+          "strategyIdReported": true,
+          "monthlyDcaWindows": 7,
+          "monthlyDcaOutperformanceRate": 100,
+          "monthlyDcaAverageExcessProfit": 36.7,
+          "monthlyDcaTotalExcessProfit": 298.57,
+          "monthlyDcaSameCashFlow": true,
+          "monthlyDcaIndependentHoldoutWindows": 3,
+          "monthlyDcaMinimumIndependentHoldoutWindows": 6,
+          "monthlyDcaHoldoutOutperformanceRate": 100,
+          "monthlyDcaHoldoutAverageExcessProfit": 5.15,
+          "monthlyDcaHoldoutMedianExcessReturn": 0.38,
+          "monthlyDcaExecutionAvailabilityProven": false,
+          "monthlyDcaTotalReturnBasisVerified": true,
+          "monthlyDcaCostsMatch": true,
+          "monthlyDcaLagMatches": true,
+          "monthlyDcaHoldoutPassed": false,
+          "monthlyDcaStrategyId": "monthly-relative-momentum-dca-v1",
+          "strategyEvidenceMatches": false
+        }
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "code": "000614",
+          "name": "华安德国DAX30A(QDII)",
+          "score": 45,
+          "suitabilityScore": 45,
           "proposedAmount": 0,
           "blockedBy": [],
           "followUp5dReturn": null,
