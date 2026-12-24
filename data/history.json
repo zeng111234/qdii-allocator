@@ -6634,14 +6634,13 @@
       "action": "PAUSE",
       "budget": 0,
       "pauseReasons": [
-        "ACCEPTANCE_GATE",
-        "PORTFOLIO_VALUATION_INCOMPLETE"
+        "ACCEPTANCE_GATE"
       ],
       "dataFreshness": {
-        "status": "PORTFOLIO_INCOMPLETE",
-        "latestNavDate": "2026-12-22",
-        "maxTradingDayLag": 2,
-        "observationCount": 27
+        "status": "UNAVAILABLE",
+        "latestNavDate": null,
+        "maxTradingDayLag": 0,
+        "observationCount": 35
       },
       "signalHealth": {
         "status": "HEALTHY",
@@ -6685,7 +6684,7 @@
           "holdingDays": 126,
           "medianExcess12Week": -5.1,
           "drawdownGapPercentagePoints": -32.93,
-          "shadowWeeks": 12,
+          "shadowWeeks": 11,
           "hardRiskViolations": 0,
           "feesIncluded": true,
           "qdiiLagIncluded": true,
@@ -6712,37 +6711,7 @@
           "strategyEvidenceMatches": false
         }
       },
-      "ranked": [
-        {
-          "rank": 1,
-          "code": "000369",
-          "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 67.86,
-          "suitabilityScore": 37.86,
-          "proposedAmount": 0,
-          "blockedBy": [
-            "FUND_WEIGHT_LIMIT",
-            "INDEX_GROUP_LIMIT"
-          ],
-          "followUp5dReturn": null,
-          "followUp10dReturn": null
-        },
-        {
-          "rank": 2,
-          "code": "000179",
-          "name": "广发美国房地产A(QDII)",
-          "score": 62.14,
-          "suitabilityScore": 17.14,
-          "proposedAmount": 0,
-          "blockedBy": [
-            "PORTFOLIO_FULL",
-            "FUND_WEIGHT_LIMIT",
-            "INDEX_GROUP_LIMIT"
-          ],
-          "followUp5dReturn": null,
-          "followUp10dReturn": null
-        }
-      ]
+      "ranked": []
     }
   ]
 }
