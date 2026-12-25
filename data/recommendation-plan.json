@@ -4,7 +4,7 @@
   "allocationWeek": "2026-12-21",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "action": "HARD_PAUSE",
   "pauseReasons": [
     "DATA_STALE",
@@ -20,9 +20,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1536.08,
-    "valuedSubtotal": 1536.08,
-    "totalWithCash": 1536.08,
+    "currentValue": 1539.9,
+    "valuedSubtotal": 1539.9,
+    "totalWithCash": 1539.9,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -68,17 +68,17 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.0985,
-    "GROWTH_TECH": 0.6447,
-    "NON_US": 0.2077,
+    "US_BROAD": 0.0989,
+    "GROWTH_TECH": 0.646,
+    "NON_US": 0.2061,
     "DEFENSIVE": 0.0491,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.4015,
-    "GROWTH_TECH": -0.2947,
-    "NON_US": -0.1577,
+    "US_BROAD": 0.4011,
+    "GROWTH_TECH": -0.296,
+    "NON_US": -0.1561,
     "DEFENSIVE": 0.0509,
     "CASH": 0
   },
@@ -138,7 +138,7 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1265,
+  "riskAnchorDrawdown": -0.1243,
   "marketRanking": [],
   "observationPool": [
     {
@@ -147,7 +147,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "000614",
@@ -155,7 +155,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "000834",
@@ -163,7 +163,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "000988",
@@ -172,7 +172,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "001092",
@@ -181,7 +181,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "012920",
@@ -190,7 +190,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "015204",
@@ -199,7 +199,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "015558",
@@ -208,7 +208,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "016664",
@@ -217,7 +217,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "017641",
@@ -225,7 +225,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "019067",
@@ -234,7 +234,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "019524",
@@ -242,7 +242,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "040018",
@@ -251,7 +251,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "040046",
@@ -259,7 +259,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "050015",
@@ -268,7 +268,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "096001",
@@ -277,7 +277,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "160213",
@@ -285,7 +285,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "160216",
@@ -294,7 +294,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "161125",
@@ -302,7 +302,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "163208",
@@ -311,7 +311,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "270023",
@@ -320,7 +320,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "270042",
@@ -328,7 +328,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "539001",
@@ -336,7 +336,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "539002",
@@ -345,7 +345,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "007280",
@@ -353,7 +353,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "008763",
@@ -361,7 +361,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "017730",
@@ -370,7 +370,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "006373",
@@ -379,7 +379,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "100055",
@@ -388,7 +388,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "005698",
@@ -397,7 +397,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "008253",
@@ -406,7 +406,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "501226",
@@ -415,7 +415,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "320013",
@@ -423,7 +423,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "000369",
@@ -431,7 +431,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     },
     {
       "code": "000041",
@@ -440,10 +440,10 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-23"
+      "latestNavDate": "2026-12-24"
     }
   ],
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
