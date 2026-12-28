@@ -4,28 +4,40 @@
   "allocationWeek": "2026-12-28",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "action": "HARD_PAUSE",
   "pauseReasons": [
-    "DATA_STALE",
-    "PURCHASE_AVAILABILITY_STALE"
+    "HOLDING_NAV_STALE:539002",
+    "HOLDING_NAV_STALE:015204",
+    "DATA_STALE"
   ],
   "dataFreshness": {
-    "status": "UNAVAILABLE",
-    "latestNavDate": null,
-    "maxTradingDayLag": 0,
-    "observationCount": 35
+    "status": "PORTFOLIO_INCOMPLETE",
+    "latestNavDate": "2026-12-25",
+    "maxTradingDayLag": 2,
+    "observationCount": 27
   },
   "budget": 0,
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1539.88,
-    "valuedSubtotal": 1539.88,
-    "totalWithCash": 1539.88,
+    "currentValue": 1537.63,
+    "valuedSubtotal": 1537.63,
+    "totalWithCash": 1537.63,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
-    "navIssues": [],
+    "navIssues": [
+      {
+        "code": "539002",
+        "reason": "STALE",
+        "lag": 3
+      },
+      {
+        "code": "015204",
+        "reason": "STALE",
+        "lag": 3
+      }
+    ],
     "pendingInvested": 0,
     "overduePendingCodes": [],
     "valuationComplete": true
@@ -39,8 +51,8 @@
     },
     "shadow": {
       "count": 20,
-      "winRate": 40,
-      "averageReturn": -0.26
+      "winRate": 50,
+      "averageReturn": 0.07
     },
     "evidenceSource": "SHADOW",
     "breakerTriggered": false,
@@ -68,18 +80,18 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.0989,
-    "GROWTH_TECH": 0.646,
-    "NON_US": 0.206,
-    "DEFENSIVE": 0.0491,
+    "US_BROAD": 0.099,
+    "GROWTH_TECH": 0.6454,
+    "NON_US": 0.2065,
+    "DEFENSIVE": 0.0492,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.4011,
-    "GROWTH_TECH": -0.296,
-    "NON_US": -0.156,
-    "DEFENSIVE": 0.0509,
+    "US_BROAD": 0.401,
+    "GROWTH_TECH": -0.2954,
+    "NON_US": -0.1565,
+    "DEFENSIVE": 0.0508,
     "CASH": 0
   },
   "executionRoutes": [],
@@ -111,7 +123,7 @@
       "holdingDays": 126,
       "medianExcess12Week": -5.1,
       "drawdownGapPercentagePoints": -32.93,
-      "shadowWeeks": 11,
+      "shadowWeeks": 12,
       "hardRiskViolations": 0,
       "feesIncluded": true,
       "qdiiLagIncluded": true,
@@ -138,66 +150,108 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1243,
-  "marketRanking": [],
-  "observationPool": [
+  "riskAnchorDrawdown": -0.1256,
+  "marketRanking": [
+    {
+      "code": "000369",
+      "name": "广发全球医疗保健指数人民币(QDII)A",
+      "indexGroup": "GLOBAL_MEDICAL",
+      "marketScore": 69.29,
+      "blockedBy": [
+        "FUND_WEIGHT_LIMIT",
+        "INDEX_GROUP_LIMIT"
+      ],
+      "channelCount": 1,
+      "routingAlternatives": []
+    },
     {
       "code": "000179",
       "name": "广发美国房地产A(QDII)",
+      "indexGroup": "US_REIT",
+      "marketScore": 61.43,
       "blockedBy": [
-        "NOT_BUYABLE"
+        "PORTFOLIO_FULL",
+        "FUND_WEIGHT_LIMIT",
+        "INDEX_GROUP_LIMIT"
       ],
-      "latestNavDate": "2026-12-24"
+      "channelCount": 1,
+      "routingAlternatives": []
+    },
+    {
+      "code": "019524",
+      "name": "华泰柏瑞纳斯达克100指数(QDII)A",
+      "indexGroup": "NDX100",
+      "marketScore": 61.43,
+      "blockedBy": [
+        "FUND_WEIGHT_LIMIT",
+        "INDEX_GROUP_LIMIT"
+      ],
+      "channelCount": 4,
+      "routingAlternatives": [
+        "270042",
+        "000834",
+        "160213"
+      ]
     },
     {
       "code": "000614",
       "name": "华安德国DAX30A(QDII)",
+      "indexGroup": "EUROPE",
+      "marketScore": 50.71,
       "blockedBy": [
-        "NOT_BUYABLE"
+        "FUND_WEIGHT_LIMIT",
+        "INDEX_GROUP_LIMIT"
       ],
-      "latestNavDate": "2026-12-24"
+      "channelCount": 1,
+      "routingAlternatives": []
     },
     {
-      "code": "000834",
-      "name": "大成纳斯达克100(QDII)",
+      "code": "320013",
+      "name": "诺安全球黄金(QDII-FOF)A",
+      "indexGroup": "GOLD",
+      "marketScore": 16.43,
       "blockedBy": [
-        "NOT_BUYABLE"
+        "DRAWDOWN_OVER_20",
+        "TREND_DETERIORATING",
+        "PORTFOLIO_FULL",
+        "FUND_WEIGHT_LIMIT",
+        "INDEX_GROUP_LIMIT"
       ],
-      "latestNavDate": "2026-12-24"
-    },
+      "channelCount": 1,
+      "routingAlternatives": []
+    }
+  ],
+  "observationPool": [
     {
       "code": "000988",
       "name": "嘉实全球互联网股票人民币",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "001092",
       "name": "广发纳斯达克生物科技A(QDII)",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "012920",
       "name": "易方达全球成长精选QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "015204",
       "name": "银华全球新能源车量化优选(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
-        "SATELLITE_ONLY"
+        "SATELLITE_ONLY",
+        "STALE_DATA"
       ],
       "latestNavDate": "2026-12-24"
     },
@@ -208,16 +262,15 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-25"
+      "latestNavDate": "2026-12-28"
     },
     {
       "code": "016664",
       "name": "天弘全球高端制造QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "017641",
@@ -225,7 +278,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "019067",
@@ -234,24 +287,15 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-25"
-    },
-    {
-      "code": "019524",
-      "name": "华泰柏瑞纳斯达克100指数(QDII)A",
-      "blockedBy": [
-        "NOT_BUYABLE"
-      ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-28"
     },
     {
       "code": "040018",
       "name": "华安香港精选QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "040046",
@@ -259,42 +303,31 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "050015",
       "name": "博时亚太精选QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "096001",
       "name": "大成标普500等权重指数(QDII)A人民币",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
-    },
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100(QDII)",
-      "blockedBy": [
-        "NOT_BUYABLE"
-      ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "160216",
       "name": "国泰大宗商品(QDII-LOF)",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "161125",
@@ -302,39 +335,29 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "163208",
       "name": "诺安油气能源",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "270023",
       "name": "广发全球精选QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
-    },
-    {
-      "code": "270042",
-      "name": "广发纳斯达克100A(QDII)",
-      "blockedBy": [
-        "NOT_BUYABLE"
-      ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "539001",
       "name": "建信纳斯达克100A(QDII)",
       "blockedBy": [
-        "NOT_BUYABLE"
+        "STALE_DATA"
       ],
       "latestNavDate": "2026-12-24"
     },
@@ -342,8 +365,8 @@
       "code": "539002",
       "name": "建信新兴市场优选QDII-A",
       "blockedBy": [
-        "NOT_BUYABLE",
-        "SATELLITE_ONLY"
+        "SATELLITE_ONLY",
+        "STALE_DATA"
       ],
       "latestNavDate": "2026-12-24"
     },
@@ -353,7 +376,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-25"
+      "latestNavDate": "2026-12-28"
     },
     {
       "code": "008763",
@@ -361,49 +384,44 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "017730",
       "name": "嘉实全球产业升级股票(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "006373",
       "name": "国富全球科技互联混合(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "100055",
       "name": "富国全球科技互联网股票(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "005698",
       "name": "华夏全球科技先锋混合(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "008253",
       "name": "华宝致远混合(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
       "latestNavDate": "2026-12-25"
@@ -412,38 +430,20 @@
       "code": "501226",
       "name": "长城全球新能源车(QDII)A",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
-    },
-    {
-      "code": "320013",
-      "name": "诺安全球黄金(QDII-FOF)A",
-      "blockedBy": [
-        "NOT_BUYABLE"
-      ],
-      "latestNavDate": "2026-12-24"
-    },
-    {
-      "code": "000369",
-      "name": "广发全球医疗保健指数人民币(QDII)A",
-      "blockedBy": [
-        "NOT_BUYABLE"
-      ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "000041",
       "name": "华夏全球股票(QDII)(人民币)",
       "blockedBy": [
-        "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     }
   ],
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -484,7 +484,7 @@
     "overheatReduced": false
   },
   "decisionMode": "DATA_BLOCKED",
-  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
+  "blockedStage": "DATA_VALIDATION",
   "routeDiagnostics": {
     "requestedBudget": 0,
     "allocatedBudget": 0,
@@ -492,6 +492,8 @@
     "eligibleHeldChannelCount": 0,
     "eligibleNewChannelCount": 0,
     "blockReasons": [
+      "HOLDING_NAV_STALE:539002",
+      "HOLDING_NAV_STALE:015204",
       "DATA_STALE"
     ]
   },
