@@ -1,10 +1,10 @@
 {
   "schemaVersion": "PersonalizedRecommendationPlanV2",
   "strategyVersion": "personalized-target-allocation-v2.1",
-  "allocationWeek": "2026-12-21",
+  "allocationWeek": "2026-12-28",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-28",
   "action": "HARD_PAUSE",
   "pauseReasons": [
     "DATA_STALE",
@@ -20,9 +20,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1539.9,
-    "valuedSubtotal": 1539.9,
-    "totalWithCash": 1539.9,
+    "currentValue": 1539.88,
+    "valuedSubtotal": 1539.88,
+    "totalWithCash": 1539.88,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -70,7 +70,7 @@
   "bucketExposure": {
     "US_BROAD": 0.0989,
     "GROWTH_TECH": 0.646,
-    "NON_US": 0.2061,
+    "NON_US": 0.206,
     "DEFENSIVE": 0.0491,
     "CASH": 0,
     "UNKNOWN": 0
@@ -78,7 +78,7 @@
   "targetGap": {
     "US_BROAD": 0.4011,
     "GROWTH_TECH": -0.296,
-    "NON_US": -0.1561,
+    "NON_US": -0.156,
     "DEFENSIVE": 0.0509,
     "CASH": 0
   },
@@ -406,7 +406,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-24"
+      "latestNavDate": "2026-12-25"
     },
     {
       "code": "501226",
@@ -443,7 +443,7 @@
       "latestNavDate": "2026-12-24"
     }
   ],
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
