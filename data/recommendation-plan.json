@@ -21,9 +21,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1537.63,
-    "valuedSubtotal": 1537.63,
-    "totalWithCash": 1537.63,
+    "currentValue": 1537.53,
+    "valuedSubtotal": 1537.53,
+    "totalWithCash": 1537.53,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [
@@ -82,7 +82,7 @@
   "bucketExposure": {
     "US_BROAD": 0.099,
     "GROWTH_TECH": 0.6454,
-    "NON_US": 0.2065,
+    "NON_US": 0.2064,
     "DEFENSIVE": 0.0492,
     "CASH": 0,
     "UNKNOWN": 0
@@ -90,7 +90,7 @@
   "targetGap": {
     "US_BROAD": 0.401,
     "GROWTH_TECH": -0.2954,
-    "NON_US": -0.1565,
+    "NON_US": -0.1564,
     "DEFENSIVE": 0.0508,
     "CASH": 0
   },
@@ -150,7 +150,7 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1256,
+  "riskAnchorDrawdown": -0.1257,
   "marketRanking": [
     {
       "code": "000369",
@@ -424,7 +424,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-25"
+      "latestNavDate": "2026-12-28"
     },
     {
       "code": "501226",
