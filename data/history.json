@@ -6556,7 +6556,7 @@
         "status": "FRESH",
         "latestNavDate": "2026-12-28",
         "maxTradingDayLag": 2,
-        "observationCount": 26
+        "observationCount": 29
       },
       "signalHealth": {
         "status": "HEALTHY",
@@ -6600,7 +6600,7 @@
           "holdingDays": 126,
           "medianExcess12Week": -5.1,
           "drawdownGapPercentagePoints": -32.93,
-          "shadowWeeks": 12,
+          "shadowWeeks": 11,
           "hardRiskViolations": 0,
           "feesIncluded": true,
           "qdiiLagIncluded": true,
@@ -6630,23 +6630,27 @@
       "ranked": [
         {
           "rank": 1,
-          "code": "000369",
-          "name": "广发全球医疗保健指数人民币(QDII)A",
-          "score": 70.63,
-          "suitabilityScore": 70.63,
+          "code": "000179",
+          "name": "广发美国房地产A(QDII)",
+          "score": 67.5,
+          "suitabilityScore": 52.5,
           "proposedAmount": 0,
-          "blockedBy": [],
+          "blockedBy": [
+            "PORTFOLIO_FULL"
+          ],
           "followUp5dReturn": null,
           "followUp10dReturn": null
         },
         {
           "rank": 2,
-          "code": "000614",
-          "name": "华安德国DAX30A(QDII)",
-          "score": 49.38,
-          "suitabilityScore": 49.38,
+          "code": "019524",
+          "name": "华泰柏瑞纳斯达克100指数(QDII)A",
+          "score": 57.5,
+          "suitabilityScore": 42.5,
           "proposedAmount": 0,
-          "blockedBy": [],
+          "blockedBy": [
+            "INDEX_GROUP_LIMIT"
+          ],
           "followUp5dReturn": null,
           "followUp10dReturn": null
         }
