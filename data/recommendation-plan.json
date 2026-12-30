@@ -4,17 +4,17 @@
   "allocationWeek": "2026-12-28",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2026-12-30",
-  "action": "HOLD",
+  "asOf": "2026-12-31",
+  "action": "HARD_PAUSE",
   "pauseReasons": [
     "ACCEPTANCE_GATE",
     "ALPHA_GATE_NOT_PASSED",
     "AGGRESSIVE_BETA_NOT_ALPHA",
-    "NO_EXECUTABLE_BUDGET"
+    "PURCHASE_AVAILABILITY_STALE"
   ],
   "dataFreshness": {
     "status": "FRESH",
-    "latestNavDate": "2026-12-28",
+    "latestNavDate": "2026-12-29",
     "maxTradingDayLag": 2,
     "observationCount": 29
   },
@@ -22,9 +22,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1532.07,
-    "valuedSubtotal": 1532.07,
-    "totalWithCash": 1532.07,
+    "currentValue": 1529.41,
+    "valuedSubtotal": 1529.41,
+    "totalWithCash": 1529.41,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -70,17 +70,17 @@
     "allowAutomaticSell": false
   },
   "bucketExposure": {
-    "US_BROAD": 0.0993,
-    "GROWTH_TECH": 0.6454,
-    "NON_US": 0.206,
+    "US_BROAD": 0.0992,
+    "GROWTH_TECH": 0.6443,
+    "NON_US": 0.207,
     "DEFENSIVE": 0.0494,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
-    "US_BROAD": 0.4007,
-    "GROWTH_TECH": -0.2954,
-    "NON_US": -0.156,
+    "US_BROAD": 0.4008,
+    "GROWTH_TECH": -0.2943,
+    "NON_US": -0.157,
     "DEFENSIVE": 0.0506,
     "CASH": 0
   },
@@ -140,13 +140,13 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1288,
+  "riskAnchorDrawdown": -0.1303,
   "marketRanking": [
     {
       "code": "000179",
       "name": "广发美国房地产A(QDII)",
       "indexGroup": "US_REIT",
-      "marketScore": 67.5,
+      "marketScore": 61.5,
       "blockedBy": [
         "PORTFOLIO_FULL"
       ],
@@ -157,16 +157,16 @@
       "code": "019524",
       "name": "华泰柏瑞纳斯达克100指数(QDII)A",
       "indexGroup": "NDX100",
-      "marketScore": 57.5,
+      "marketScore": 56,
       "blockedBy": [
         "INDEX_GROUP_LIMIT"
       ],
       "channelCount": 5,
       "routingAlternatives": [
-        "270042",
         "539001",
-        "000834",
-        "160213"
+        "270042",
+        "160213",
+        "000834"
       ]
     }
   ],
@@ -177,7 +177,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "000988",
@@ -186,7 +186,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "001092",
@@ -194,7 +194,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "012920",
@@ -203,7 +203,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "015204",
@@ -212,7 +212,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "015558",
@@ -221,7 +221,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-29"
+      "latestNavDate": "2026-12-30"
     },
     {
       "code": "016664",
@@ -229,7 +229,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "017641",
@@ -237,7 +237,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "019067",
@@ -246,7 +246,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-29"
+      "latestNavDate": "2026-12-30"
     },
     {
       "code": "040018",
@@ -254,7 +254,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "040046",
@@ -262,7 +262,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "050015",
@@ -271,7 +271,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "096001",
@@ -279,7 +279,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "160216",
@@ -287,7 +287,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "161125",
@@ -295,7 +295,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "163208",
@@ -303,7 +303,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "270023",
@@ -311,7 +311,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "539002",
@@ -319,7 +319,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "007280",
@@ -327,7 +327,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-29"
+      "latestNavDate": "2026-12-30"
     },
     {
       "code": "008763",
@@ -335,7 +335,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "017730",
@@ -344,7 +344,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "006373",
@@ -352,7 +352,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "100055",
@@ -360,7 +360,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "005698",
@@ -369,7 +369,7 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "008253",
@@ -385,7 +385,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "320013",
@@ -393,7 +393,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "000369",
@@ -401,7 +401,7 @@
       "blockedBy": [
         "NOT_BUYABLE"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     },
     {
       "code": "000041",
@@ -410,10 +410,10 @@
         "NOT_BUYABLE",
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-28"
+      "latestNavDate": "2026-12-29"
     }
   ],
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
@@ -459,10 +459,10 @@
     "requestedBudget": 20,
     "signalConfirmed": false
   },
-  "decisionMode": "AGGRESSIVE_BETA_DCA",
+  "decisionMode": "DATA_BLOCKED",
   "recommendationBasis": "AGGRESSIVE_TARGET_ALLOCATION",
   "expectedEdge": "HIGHER_EXPECTED_BETA_NOT_PROVEN_ALPHA",
-  "blockedStage": "ROUTE_BLOCKED",
+  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
   "routeDiagnostics": {
     "requestedBudget": 20,
     "allocatedBudget": 0,
