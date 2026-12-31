@@ -10,7 +10,7 @@
     "ACCEPTANCE_GATE",
     "ALPHA_GATE_NOT_PASSED",
     "AGGRESSIVE_BETA_NOT_ALPHA",
-    "PURCHASE_AVAILABILITY_STALE"
+    "NAV_REFRESH_FAILED"
   ],
   "dataFreshness": {
     "status": "FRESH",
@@ -22,9 +22,9 @@
   "candidates": [],
   "portfolioRisk": {
     "holdingCount": 25,
-    "currentValue": 1529.41,
-    "valuedSubtotal": 1529.41,
-    "totalWithCash": 1529.41,
+    "currentValue": 1529.18,
+    "valuedSubtotal": 1529.18,
+    "totalWithCash": 1529.18,
     "unknownHoldings": [],
     "unvaluedHoldings": [],
     "navIssues": [],
@@ -71,16 +71,16 @@
   },
   "bucketExposure": {
     "US_BROAD": 0.0992,
-    "GROWTH_TECH": 0.6443,
-    "NON_US": 0.207,
+    "GROWTH_TECH": 0.6444,
+    "NON_US": 0.2069,
     "DEFENSIVE": 0.0494,
     "CASH": 0,
     "UNKNOWN": 0
   },
   "targetGap": {
     "US_BROAD": 0.4008,
-    "GROWTH_TECH": -0.2943,
-    "NON_US": -0.157,
+    "GROWTH_TECH": -0.2944,
+    "NON_US": -0.1569,
     "DEFENSIVE": 0.0506,
     "CASH": 0
   },
@@ -140,7 +140,7 @@
       "strategyEvidenceMatches": false
     }
   },
-  "riskAnchorDrawdown": -0.1303,
+  "riskAnchorDrawdown": -0.1304,
   "marketRanking": [
     {
       "code": "000179",
@@ -377,7 +377,7 @@
       "blockedBy": [
         "SATELLITE_ONLY"
       ],
-      "latestNavDate": "2026-12-29"
+      "latestNavDate": "2026-12-30"
     },
     {
       "code": "501226",
@@ -462,7 +462,7 @@
   "decisionMode": "DATA_BLOCKED",
   "recommendationBasis": "AGGRESSIVE_TARGET_ALLOCATION",
   "expectedEdge": "HIGHER_EXPECTED_BETA_NOT_PROVEN_ALPHA",
-  "blockedStage": "PURCHASE_AVAILABILITY_STALE",
+  "blockedStage": "NAV_REFRESH_FAILED",
   "routeDiagnostics": {
     "requestedBudget": 20,
     "allocatedBudget": 0,
