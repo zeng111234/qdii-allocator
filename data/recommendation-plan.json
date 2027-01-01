@@ -4,7 +4,7 @@
   "allocationWeek": "2026-12-28",
   "syncRevision": 5,
   "riskAnchorValue": 1758.5,
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "action": "HARD_PAUSE",
   "pauseReasons": [
     "ACCEPTANCE_GATE",
@@ -413,7 +413,7 @@
       "latestNavDate": "2026-12-30"
     }
   ],
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "decisionRevision": 1,
   "riskProfile": "AGGRESSIVE",
   "targetBuckets": {
